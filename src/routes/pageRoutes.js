@@ -66,6 +66,7 @@ router.get('/ecpay/payment/:orderId', function (req, res) {
   if (order.status !== 'pending') {
     return res.redirect('/orders/' + order.id);
   }
+  if (!order.merchant_trade_no) return res.status(400).send('此舊訂單沒有綠界交易編號，請建立新訂單');
   const items = db.prepare('SELECT product_name, product_price, quantity FROM order_items WHERE order_id = ?').all(order.id);
   const html = buildAioFormHtml(order, items);
   res.type('text/html').send(html);

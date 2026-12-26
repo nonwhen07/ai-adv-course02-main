@@ -1,5 +1,7 @@
 # 功能清單與完成狀態
 
+> 現行驗收範圍與證據見 [ACCEPTANCE-01.md](./ACCEPTANCE-01.md)。完成狀態僅代表所列範圍，不代表所有付款方式或正式環境皆已驗證。
+
 ## 功能總覽
 
 | 功能區塊 | 狀態 | 說明 |
@@ -8,12 +10,12 @@
 | 商品瀏覽 | ✅ 完成 | 公開商品列表與詳情 |
 | 購物車管理 | ✅ 完成 | 雙模式認證（JWT / Session ID） |
 | 訂單管理 | ✅ 完成 | 建立、查詢、模擬付款 |
-| 綠界金流串接 | ✅ 完成 | ECPay AIO 付款、QueryTradeInfo 查詢驗證 |
+| 綠界金流串接 | ✅ 信用卡本機驗收 | staging 模擬信用卡、3D OTP 與實際 QueryTradeInfo；其他付款／背景通知未驗證 |
 | 後台商品管理 | ✅ 完成 | 商品 CRUD |
 | 後台訂單管理 | ✅ 完成 | 訂單查詢與狀態篩選 |
 | 前台頁面 | ✅ 完成 | EJS + Tailwind CSS |
 | 後台頁面 | ✅ 完成 | EJS + Tailwind CSS |
-| 測試 | ✅ 完成 | Vitest + supertest，6 個測試檔案 |
+| 測試 | ✅ 完成 | Vitest + supertest，7 個測試檔案、63 項通過 |
 | API 文件 | ✅ 完成 | Swagger/OpenAPI 生成 |
 
 ---
@@ -74,6 +76,8 @@
 **行為描述**：回傳當前登入使用者的基本資料。需要有效的 JWT token。
 
 **認證**：JWT（authMiddleware）
+
+登入或註冊成功時，若帶 X-Session-Id，會將該瀏覽器的訪客購物車交易式合併至會員；同商品數量相加，重複登入不重複合併，錯誤帳密不轉移。保留合併後數量，下單時仍重新檢查庫存。
 
 **回應欄位**：id, email, name, role, created_at
 
@@ -238,7 +242,7 @@
 3. 從 `cart_items JOIN products` 取得購物車品項（僅查 `user_id`，不含 session）
 4. 購物車為空 → 400 CART_EMPTY
 5. 逐品項檢查庫存，不足者收集名稱 → 400「以下商品庫存不足：名稱1, 名稱2」
-6. 計算 `totalAmount = Σ(price × quantity)`
+6. 計算商品小計；小計未滿 500 元加運費 150 元，滿 500 元免運。空車不收運費。`totalAmount = 商品小計 + shipping_fee`，由伺服器計算並保存快照。
 7. 生成 `orderNo = ORD-YYYYMMDD-{5碼UUID大寫}`
 8. **Transaction**：INSERT order → INSERT order_items（快照名稱+價格） → UPDATE stock → DELETE cart_items
 9. 回傳 201 + 訂單詳情
@@ -276,6 +280,8 @@
 
 **行為描述**：模擬付款結果，更新訂單狀態。不涉及真實金流，保留作為開發除錯工具。正式付款流程請使用綠界金流。
 
+**啟用條件**：ALLOW_SIMULATED_PAYMENTS=true、NODE_ENV 非 production 且綠界為 staging；預設關閉，未啟用回 404。
+
 **Request Body**：
 
 | 欄位 | 型別 | 必填 | 說明 |
@@ -304,11 +310,11 @@
 ### 整體付款流程
 
 ```
-結帳送出訂單 → POST /api/orders 建立訂單（含 merchant_trade_no）
+結帳送出訂單 → POST /api/orders 建立訂單（含 merchant_trade_no 與 shipping_fee）
   → 前端導向 GET /ecpay/payment/:orderId
   → Server 產生 ECPay 參數 + CheckMacValue → 回傳自動送出 HTML 表單
   → 瀏覽器 POST 至綠界付款頁 → 使用者完成付款
-  → 綠界透過 ClientBackURL 導回 /orders/:orderId?payment=pending
+  → 使用者點「返回商店」後經 ClientBackURL 導回 /orders/:orderId?payment=pending
   → 使用者點擊「查詢付款狀態」或頁面自動觸發查詢
   → POST /api/orders/:id/check-payment → Server 呼叫 QueryTradeInfo API
   → 驗證成功則更新訂單狀態為 paid
@@ -325,7 +331,7 @@
 - 產生 ECPay 所需參數：MerchantID、MerchantTradeNo、MerchantTradeDate（台灣時區）、TotalAmount、ItemName（商品名稱以 `#` 連接，上限 400 bytes）等
 - 計算 CheckMacValue（SHA256，ECPay 專用 URL 編碼）
 - 設定 ClientBackURL 為 `/orders/:orderId?payment=pending`（付款後瀏覽器導回）
-- 設定 ReturnURL 為 `${BASE_URL}/ecpay/notify`（本地端不會被呼叫，但為必填欄位）
+- 設定 ReturnURL 為 `${BASE_URL}/ecpay/notify`（localhost 無法收到綠界通知，此通知端點尚未實作，為已知驗收限制）
 - 回傳 Content-Type: text/html，瀏覽器自動送出表單
 
 **ECPay 參數**：
@@ -333,9 +339,9 @@
 | 參數 | 值 | 說明 |
 |------|------|------|
 | MerchantID | 環境變數 `ECPAY_MERCHANT_ID` | 測試：3002607 |
-| MerchantTradeNo | 訂單的 `merchant_trade_no` | 由 order_no 去除連字號產生，最多 20 字元 |
+| MerchantTradeNo | 訂單的 `merchant_trade_no` | F + 19 碼 UUID 去連字號前綴，獨立於顯示訂單編號 |
 | PaymentType | `aio` | 固定值 |
-| ChoosePayment | `ALL` | 顯示所有付款方式 |
+| ChoosePayment | `Credit` | 本輪僅驗收信用卡；綠界可能額外顯示錢包，仍列未驗證 |
 | EncryptType | `1` | SHA256 |
 
 ### POST /api/orders/:id/check-payment — 查詢綠界付款狀態
@@ -349,9 +355,9 @@
 2. 訂單已非 pending → 直接回傳現有狀態
 3. 訂單無 `merchant_trade_no` → 400
 4. 呼叫綠界 `POST /Cashier/QueryTradeInfo/V5`（TimeStamp 每次重新產生，有效期 3 分鐘）
-5. 驗證回應中的 CheckMacValue
+5. 驗證回應 CheckMacValue、MerchantID、MerchantTradeNo、TradeAmt，且僅接受 Credit 開頭的 PaymentType；查詢逾時 15 秒
 6. `TradeStatus === '1'` → 更新訂單狀態為 `paid`，回傳成功
-7. 其他 TradeStatus → 回傳「尚未完成付款」
+7. 其他 TradeStatus → 回傳「尚未完成付款」；驗證失敗不變更訂單。付款查詢僅 pending → paid，不再次扣庫存。
 
 **錯誤情境**：
 

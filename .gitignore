@@ -39,3 +39,7 @@ coverage/
 .claude/*.local.json
 public/css/output.css
 qa.md
+
+# Local skills and isolated browser verification tools
+.agents/skills/ecpay/
+.tmp/

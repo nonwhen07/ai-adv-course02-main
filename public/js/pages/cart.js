@@ -3,6 +3,7 @@ const { createApp, ref, computed, onMounted } = Vue;
 createApp({
   setup() {
     const items = ref([]);
+    const shippingFee = ref(0);
     const loading = ref(true);
     const confirmVisible = ref(false);
     const deleteItemId = ref('');
@@ -18,6 +19,7 @@ createApp({
       try {
         const res = await apiFetch('/api/cart');
         items.value = res.data.items;
+        shippingFee.value = res.data.shipping_fee;
       } catch (e) {
         Notification.show('載入購物車失敗', 'error');
       } finally {
@@ -34,6 +36,7 @@ createApp({
         });
         var item = items.value.find(function (i) { return i.id === itemId; });
         if (item) item.quantity = qty;
+        await loadCart();
       } catch (e) {
         Notification.show('更新數量失敗', 'error');
       }
@@ -49,6 +52,7 @@ createApp({
       try {
         await apiFetch('/api/cart/' + deleteItemId.value, { method: 'DELETE' });
         items.value = items.value.filter(function (i) { return i.id !== deleteItemId.value; });
+        await loadCart();
         Notification.show('已從購物車移除', 'success');
       } catch (e) {
         Notification.show('移除失敗', 'error');
@@ -68,7 +72,7 @@ createApp({
     });
 
     return {
-      items, loading, total, confirmVisible,
+      items, loading, total, shippingFee, confirmVisible,
       updateQuantity, confirmDelete, handleDelete, goCheckout
     };
   }

@@ -2,6 +2,18 @@
 
 花卉電商全端應用，提供前台商品瀏覽、購物車、訂單管理，以及後台商品與訂單管理功能。支援訪客購物車（X-Session-Id）與會員登入（JWT）雙模式。
 
+> 01 驗收結果、未驗證範圍及 02 收尾追蹤：[ACCEPTANCE-01.md](./ACCEPTANCE-01.md)。本輪已完成綠界 staging 信用卡模擬付款與實際查詢，未驗收其他付款方式或背景通知。
+
+## ECPay skill 安裝
+
+金流工作前執行下列命令（專案本地安裝，不進版控）：
+
+~~~bash
+git clone https://github.com/ECPay/ECPay-API-Skill.git .agents/skills/ecpay
+~~~
+
+Codex 入口為專案根目錄 AGENTS.md，金流知識庫入口為 .agents/skills/ecpay/AGENTS.md 與 SKILL.md。新對話會探索此本地 skill。不要把 archive 計畫或 skill 範例直接當成最新 API 規格，須核對 references/ 的官方文件。
+
 ## 技術棧
 
 | 分類 | 技術 | 版本 |
@@ -72,6 +84,7 @@ npm run openapi
 | [DEVELOPMENT.md](./DEVELOPMENT.md) | 開發規範、命名規則、計畫歸檔流程 |
 | [FEATURES.md](./FEATURES.md) | 功能列表與完成狀態（含行為描述） |
 | [TESTING.md](./TESTING.md) | 測試規範與指南 |
+| [ACCEPTANCE-01.md](./ACCEPTANCE-01.md) | 01 驗收紀錄與延後項目 |
 | [CHANGELOG.md](./CHANGELOG.md) | 更新日誌 |
 | [plans/](./plans/) | 開發計畫目錄 |
 | [plans/archive/](./plans/archive/) | 已完成計畫歸檔 |

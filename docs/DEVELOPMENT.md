@@ -95,7 +95,7 @@ router.get('/profile', authMiddleware, (req, res) => { ... });
 ```
 
 6. **撰寫測試**：在 `tests/` 下新增對應測試檔案
-7. **更新 vitest.config.js**：在 `sequence.files` 中加入新測試檔案（注意順序依賴）
+7. **測試隔離**：測試檔自行建立 fixture，不使用 sequence.files、不依賴其他檔案的執行順序；NODE_ENV=test 強制使用記憶體資料庫。
 
 ## 新增 Middleware 步驟
 
@@ -150,11 +150,13 @@ CREATE TABLE IF NOT EXISTS your_table (
 | `FRONTEND_URL` | CORS 允許來源 | 選填 | `http://localhost:3001`（app.js fallback） |
 | `ADMIN_EMAIL` | 種子管理員信箱 | 選填 | `admin@hexschool.com` |
 | `ADMIN_PASSWORD` | 種子管理員密碼 | 選填 | `12345678` |
+| `DATABASE_PATH` | 資料庫路徑或 :memory: | 選填；test 強制記憶體 | database.sqlite |
+| `ALLOW_SIMULATED_PAYMENTS` | 啟用除錯付款 API | 選填，僅 staging 且非 production | false |
 | `NODE_ENV` | 執行環境 | 選填 | 無（影響 bcrypt salt rounds：`test` → 1，其他 → 10） |
-| `ECPAY_MERCHANT_ID` | 綠界商店代號 | 選填（目前未使用） | `3002607` |
-| `ECPAY_HASH_KEY` | 綠界 HashKey | 選填（目前未使用） | — |
-| `ECPAY_HASH_IV` | 綠界 HashIV | 選填（目前未使用） | — |
-| `ECPAY_ENV` | 綠界環境 | 選填（目前未使用） | `staging` |
+| `ECPAY_MERCHANT_ID` | 綠界商店代號 | 選填（金流使用） | `3002607` |
+| `ECPAY_HASH_KEY` | 綠界 HashKey | 選填（金流使用） | — |
+| `ECPAY_HASH_IV` | 綠界 HashIV | 選填（金流使用） | — |
+| `ECPAY_ENV` | 綠界環境 | 選填（金流使用） | `staging` |
 
 ## JSDoc / OpenAPI 格式說明
 

@@ -7,6 +7,7 @@ createApp({
     const loading = ref(true);
     const submitting = ref(false);
     const cartItems = ref([]);
+    const shippingFee = ref(0);
     const form = ref({ recipientName: '', recipientEmail: '', recipientAddress: '' });
     const errors = ref({});
 
@@ -49,6 +50,7 @@ createApp({
       try {
         const res = await apiFetch('/api/cart');
         cartItems.value = res.data.items;
+        shippingFee.value = res.data.shipping_fee;
         if (cartItems.value.length === 0) {
           window.location.href = '/cart';
           return;
@@ -60,6 +62,6 @@ createApp({
       loading.value = false;
     });
 
-    return { loading, submitting, cartItems, form, errors, cartTotal, submitOrder };
+    return { loading, submitting, cartItems, form, errors, cartTotal, shippingFee, submitOrder };
   }
 }).mount('#app');

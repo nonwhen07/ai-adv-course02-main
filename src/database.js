@@ -3,7 +3,8 @@ const path = require('path');
 const bcrypt = require('bcrypt');
 const { v4: uuidv4 } = require('uuid');
 
-const dbPath = path.join(__dirname, '..', 'database.sqlite');
+const dbPath = process.env.NODE_ENV === 'test' ? ':memory:'
+  : (process.env.DATABASE_PATH || path.join(__dirname, '..', 'database.sqlite'));
 const db = new Database(dbPath);
 
 // Enable WAL mode for better performance
@@ -68,12 +69,10 @@ function initializeDatabase() {
     );
   `);
 
-  // Migration: add merchant_trade_no column for ECPay integration
-  try {
-    db.exec(`ALTER TABLE orders ADD COLUMN merchant_trade_no TEXT`);
-  } catch (e) {
-    // Column already exists, ignore
-  }
+  // Preserve old orders' totals; their historical shipping fee remains zero.
+  const orderColumns = db.prepare('PRAGMA table_info(orders)').all().map(column => column.name);
+  if (!orderColumns.includes('merchant_trade_no')) db.exec('ALTER TABLE orders ADD COLUMN merchant_trade_no TEXT');
+  if (!orderColumns.includes('shipping_fee')) db.exec('ALTER TABLE orders ADD COLUMN shipping_fee INTEGER NOT NULL DEFAULT 0');
 
   // Seed data
   seedAdminUser();

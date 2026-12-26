@@ -80,12 +80,12 @@
       </div>
       <div class="flex justify-between items-center mb-4 text-sm">
         <span class="text-text-secondary">運費</span>
-        <span class="text-text-primary">{{ total >= 500 ? '免運' : 'NT$ 150' }}</span>
+        <span class="text-text-primary">{{ shippingFee === 0 ? '免運' : 'NT$ ' + shippingFee }}</span>
       </div>
       <div class="border-t border-gray-100 pt-4 flex justify-between items-center">
         <span class="font-bold text-text-primary">總計</span>
         <span class="font-bold text-xl text-rose-primary">
-          NT$ {{ (total + (total >= 500 ? 0 : 150)).toLocaleString() }}
+          NT$ {{ (total + shippingFee).toLocaleString() }}
         </span>
       </div>
       <button

@@ -10,7 +10,10 @@ document.addEventListener('DOMContentLoaded', function () {
       if (Auth.isAdmin()) {
         html += '<a href="/admin/products" class="text-rose-primary hover:text-rose-dark">後台管理</a>';
       }
-      html += '<span class="text-text-secondary">' + (user?.name || '') + '</span>';
+      const nameEl = document.createElement('span');
+      nameEl.className = 'text-text-secondary';
+      nameEl.textContent = user?.name || '';
+      html += nameEl.outerHTML;
       html += '<button onclick="Auth.logout()" class="text-text-muted hover:text-rose-primary transition-colors">登出</button>';
       authNav.innerHTML = html;
     } else {

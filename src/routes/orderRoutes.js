@@ -2,7 +2,8 @@ const express = require('express');
 const { v4: uuidv4 } = require('uuid');
 const db = require('../database');
 const authMiddleware = require('../middleware/authMiddleware');
-const { queryTradeInfo, verifyCheckMacValue, ECPAY_CONFIG } = require('../utils/ecpay');
+const { calculatePricing } = require('../utils/pricing');
+const { queryTradeInfo, ECPAY_CONFIG } = require('../utils/ecpay');
 
 const router = express.Router();
 
@@ -55,6 +56,10 @@ function generateOrderNo() {
  *                       type: string
  *                     total_amount:
  *                       type: integer
+ *                     shipping_fee:
+ *                       type: integer
+ *                     merchant_trade_no:
+ *                       type: string
  *                     status:
  *                       type: string
  *                     items:
@@ -128,20 +133,22 @@ router.post('/', (req, res) => {
   }
 
   // Calculate total
-  const totalAmount = cartItems.reduce(
+  const subtotal = cartItems.reduce(
     (sum, item) => sum + item.product_price * item.quantity, 0
   );
 
+  const pricing = calculatePricing(subtotal);
+  const totalAmount = pricing.total_amount;
   const orderId = uuidv4();
   const orderNo = generateOrderNo();
-  const merchantTradeNo = orderNo.replace(/-/g, '');
+  const merchantTradeNo = 'F' + uuidv4().replace(/-/g, '').slice(0, 19);
 
   // Transaction: create order, order items, deduct stock, clear cart
   const createOrder = db.transaction(() => {
     db.prepare(
-      `INSERT INTO orders (id, order_no, user_id, recipient_name, recipient_email, recipient_address, total_amount, merchant_trade_no)
-       VALUES (?, ?, ?, ?, ?, ?, ?, ?)`
-    ).run(orderId, orderNo, userId, recipientName, recipientEmail, recipientAddress, totalAmount, merchantTradeNo);
+      `INSERT INTO orders (id, order_no, user_id, recipient_name, recipient_email, recipient_address, total_amount, merchant_trade_no, shipping_fee)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`
+    ).run(orderId, orderNo, userId, recipientName, recipientEmail, recipientAddress, totalAmount, merchantTradeNo, pricing.shipping_fee);
 
     const insertItem = db.prepare(
       `INSERT INTO order_items (id, order_id, product_id, product_name, product_price, quantity)
@@ -170,6 +177,8 @@ router.post('/', (req, res) => {
       id: order.id,
       order_no: order.order_no,
       total_amount: order.total_amount,
+      shipping_fee: order.shipping_fee,
+      merchant_trade_no: order.merchant_trade_no,
       status: order.status,
       items: orderItems,
       created_at: order.created_at
@@ -379,6 +388,9 @@ router.get('/:id', (req, res) => {
  *         description: 訂單不存在
  */
 router.patch('/:id/pay', (req, res) => {
+  if (process.env.NODE_ENV === 'production' || !ECPAY_CONFIG.isStaging || process.env.ALLOW_SIMULATED_PAYMENTS !== 'true') {
+    return res.status(404).json({ data: null, error: 'NOT_FOUND', message: '模擬付款未啟用' });
+  }
   const { action } = req.body;
   const userId = req.user.userId;
 
@@ -435,7 +447,9 @@ router.patch('/:id/pay', (req, res) => {
  *       200:
  *         description: 查詢成功
  *       400:
- *         description: 訂單狀態不是 pending
+ *         description: 訂單沒有綠界交易編號
+ *       500:
+ *         description: 綠界查詢或付款驗證失敗
  *       404:
  *         description: 訂單不存在
  */
@@ -463,8 +477,10 @@ router.post('/:id/check-payment', async (req, res) => {
   try {
     const result = await queryTradeInfo(order.merchant_trade_no);
 
+    if (String(result.TradeAmt) !== String(order.total_amount)) throw new Error('綠界交易金額不符');
+    if (!String(result.PaymentType || '').startsWith('Credit')) throw new Error('目前僅驗收信用卡付款');
     if (result.TradeStatus === '1') {
-      db.prepare('UPDATE orders SET status = ? WHERE id = ?').run('paid', order.id);
+      db.prepare("UPDATE orders SET status = 'paid' WHERE id = ? AND status = 'pending'").run(order.id);
       const updated = db.prepare('SELECT * FROM orders WHERE id = ?').get(order.id);
       const items = db.prepare('SELECT product_name, product_price, quantity FROM order_items WHERE order_id = ?').all(order.id);
       return res.json({
@@ -485,7 +501,7 @@ router.post('/:id/check-payment', async (req, res) => {
     return res.status(500).json({
       data: null,
       error: 'ECPAY_QUERY_ERROR',
-      message: '查詢綠界付款狀態失敗：' + err.message
+      message: '查詢綠界付款狀態失敗，請稍後再試'
     });
   }
 });

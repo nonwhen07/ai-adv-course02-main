@@ -6,7 +6,8 @@ createApp({
 
     const el = document.getElementById('app');
     const orderId = el.dataset.orderId;
-    const paymentResult = ref(el.dataset.paymentResult || null);
+    // A browser query string is not evidence of payment.
+    const paymentResult = ref(el.dataset.paymentResult === 'pending' ? 'pending' : null);
 
     const order = ref(null);
     const loading = ref(true);
@@ -49,6 +50,8 @@ createApp({
       try {
         const res = await apiFetch('/api/orders/' + orderId);
         order.value = res.data;
+        if (order.value.status === 'paid') paymentResult.value = 'success';
+        else if (order.value.status === 'failed') paymentResult.value = 'failed';
 
         if (paymentResult.value === 'pending' && order.value.status === 'pending') {
           await checkPayment();

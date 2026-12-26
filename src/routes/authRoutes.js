@@ -4,6 +4,7 @@ const jwt = require('jsonwebtoken');
 const { v4: uuidv4 } = require('uuid');
 const db = require('../database');
 const authMiddleware = require('../middleware/authMiddleware');
+const mergeGuestCart = require('../utils/mergeGuestCart');
 
 const router = express.Router();
 
@@ -115,6 +116,8 @@ router.post('/register', (req, res) => {
     { expiresIn: '7d' }
   );
 
+  mergeGuestCart(req.sessionId, user.id);
+
   res.status(201).json({
     data: {
       user: { id: user.id, email: user.email, name: user.name, role: user.role },
@@ -212,6 +215,8 @@ router.post('/login', (req, res) => {
     process.env.JWT_SECRET,
     { expiresIn: '7d' }
   );
+
+  mergeGuestCart(req.sessionId, user.id);
 
   res.json({
     data: {

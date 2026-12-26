@@ -90,7 +90,13 @@ function buildItemName(items) {
       const part = `${item.product_name} x${item.quantity}`;
       const next = truncated ? truncated + '#' + part : part;
       if (Buffer.byteLength(next, 'utf8') > 390) {
-        return truncated + '#...';
+        if (truncated) return truncated + '#...';
+        let short = '';
+        for (const char of part) {
+          if (Buffer.byteLength(short + char, 'utf8') > 390) break;
+          short += char;
+        }
+        return short + '...';
       }
       truncated = next;
     }
@@ -113,7 +119,8 @@ function buildAioFormHtml(order, items, config) {
     ItemName: buildItemName(items),
     ReturnURL: baseUrl + '/ecpay/notify',
     ClientBackURL: baseUrl + '/orders/' + order.id + '?payment=pending',
-    ChoosePayment: 'ALL',
+    // Source: https://developers.ecpay.com.tw/2862/; 01 acceptance covers credit only.
+    ChoosePayment: 'Credit',
     EncryptType: '1',
   };
 
@@ -161,6 +168,7 @@ async function queryTradeInfo(merchantTradeNo, config) {
     method: 'POST',
     headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
     body,
+    signal: AbortSignal.timeout(15000),
   });
 
   if (!response.ok) {
@@ -169,6 +177,11 @@ async function queryTradeInfo(merchantTradeNo, config) {
 
   const responseText = await response.text();
   const result = Object.fromEntries(new URLSearchParams(responseText));
+  // Source: https://developers.ecpay.com.tw/2890/; never trust status before verification.
+  if (!verifyCheckMacValue(result, cfg.hashKey, cfg.hashIV)) throw new Error('綠界檢查碼驗證失敗');
+  if (result.MerchantID !== cfg.merchantId || result.MerchantTradeNo !== merchantTradeNo) {
+    throw new Error('綠界交易資料不符');
+  }
   return result;
 }
 

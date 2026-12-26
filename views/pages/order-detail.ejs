@@ -41,6 +41,7 @@
       </div>
     </div>
 
+    <p v-if="order.shipping_fee" class="text-sm text-text-secondary mb-4">訂單總額含運費 NT$ {{ order.shipping_fee }}</p>
     <!-- Order Items -->
     <div class="bg-white rounded-2xl shadow-sm p-6 mb-6">
       <h2 class="font-medium text-text-primary mb-3">商品明細</h2>

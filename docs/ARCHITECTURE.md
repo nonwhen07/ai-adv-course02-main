@@ -1,12 +1,14 @@
 # 架構文件
 
+> 本輪驗收與限制詳見 [ACCEPTANCE-01.md](./ACCEPTANCE-01.md)。金流先限定 staging 信用卡；其餘付款方式與背景通知延後。
+
 ## 目錄結構
 
 ```
 ├── app.js                          # Express 應用設定：view engine、靜態檔案、middleware 串接、路由掛載、404/錯誤處理
 ├── server.js                       # 伺服器啟動入口，監聽 PORT（預設 3001）
 ├── package.json                    # 專案設定與 npm scripts
-├── vitest.config.js                # Vitest 測試設定（循序執行、檔案順序）
+├── vitest.config.js                # Vitest 測試設定（不平行、強制記憶體資料隔離）
 ├── swagger-config.js               # Swagger/OpenAPI 設定（OpenAPI 3.0.3）
 ├── generate-openapi.js             # 從 JSDoc 註解生成 openapi.json
 ├── database.sqlite                 # SQLite 資料庫檔案（自動建立）
@@ -281,8 +283,8 @@ server.js
 
 ## 資料庫 Schema
 
-引擎：SQLite3（better-sqlite3，同步 API）  
-檔案：`database.sqlite`（專案根目錄，自動建立）  
+引擎：SQLite3（better-sqlite3，同步 API）
+檔案：預設 `database.sqlite`；DATABASE_PATH 可指定獨立路徑或 :memory:。NODE_ENV=test 強制 :memory:，不讀寫現有資料庫。
 模式：WAL（Write-Ahead Logging），啟用 foreign keys
 
 ### users
@@ -331,7 +333,8 @@ server.js
 | recipient_address | TEXT | NOT NULL | 收件地址 |
 | total_amount | INTEGER | NOT NULL | 訂單總金額 |
 | status | TEXT | NOT NULL DEFAULT 'pending', CHECK IN ('pending','paid','failed') | 訂單狀態 |
-| merchant_trade_no | TEXT | 可為 NULL | 綠界交易編號（由 order_no 去除連字號產生，如 `ORD20260412A1B2C`） |
+| merchant_trade_no | TEXT | 可為 NULL | 綠界交易編號，F + UUID 去連字號後前 19 碼 |
+| shipping_fee | INTEGER | NOT NULL DEFAULT 0 | 下單運費快照；舊單維持總額，預設 0 |
 | created_at | TEXT | NOT NULL DEFAULT datetime('now') | 建立時間 |
 
 ### order_items
@@ -356,7 +359,7 @@ server.js
 ├─ 2. 取得用戶購物車所有品項（JOIN products 取得即時價格與庫存）
 ├─ 3. 檢查購物車是否為空 → 400 CART_EMPTY
 ├─ 4. 檢查每個品項庫存是否充足 → 400 STOCK_INSUFFICIENT（列出所有不足商品名稱）
-├─ 5. 計算 totalAmount = Σ(price × quantity)
+├─ 5. 計算商品小計與運費：未滿 500 加 150，滿 500 免運；保存 shipping_fee 與 total_amount 快照
 ├─ 6. 生成 orderNo: ORD-YYYYMMDD-{5碼UUID}
 │
 └─ 7. 🔒 Transaction 開始
@@ -384,13 +387,14 @@ server.js
   │
   ├─ 使用者在綠界付款頁面完成付款
   │
-  ├─ 綠界透過 ClientBackURL 將瀏覽器導回
+  ├─ 使用者點「返回商店」後經 ClientBackURL 導回
   │    └─ /orders/:orderId?payment=pending
   │
   └─ 付款驗證
        └─ POST /api/orders/:id/check-payment
             ├─ 呼叫綠界 QueryTradeInfo API（TimeStamp 每次重新產生）
-            ├─ TradeStatus === '1' → 更新訂單狀態為 paid
+            ├─ 先驗證檢查碼、商店、交易編號、金額及信用卡付款方式
+            ├─ TradeStatus === '1' → pending 更新為 paid，不重複扣庫存
             └─ 其他 → 回傳「尚未完成付款」
 ```
 

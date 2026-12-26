@@ -2,6 +2,7 @@ const express = require('express');
 const { v4: uuidv4 } = require('uuid');
 const jwt = require('jsonwebtoken');
 const db = require('../database');
+const { calculatePricing } = require('../utils/pricing');
 
 const router = express.Router();
 
@@ -128,7 +129,7 @@ router.get('/', dualAuth, (req, res) => {
   const total = items.reduce((sum, item) => sum + item.product.price * item.quantity, 0);
 
   res.json({
-    data: { items, total },
+    data: { items, total, ...calculatePricing(total) },
     error: null,
     message: '成功'
   });
@@ -191,7 +192,7 @@ router.post('/', dualAuth, (req, res) => {
     return res.status(400).json({ data: null, error: 'VALIDATION_ERROR', message: 'productId 為必填欄位' });
   }
 
-  const qty = parseInt(quantity);
+  const qty = quantity;
   if (!Number.isInteger(qty) || qty < 1) {
     return res.status(400).json({ data: null, error: 'VALIDATION_ERROR', message: 'quantity 必須為正整數' });
   }
@@ -292,7 +293,7 @@ router.patch('/:itemId', dualAuth, (req, res) => {
   const { itemId } = req.params;
   const { quantity } = req.body;
 
-  const qty = parseInt(quantity);
+  const qty = quantity;
   if (!Number.isInteger(qty) || qty < 1) {
     return res.status(400).json({ data: null, error: 'VALIDATION_ERROR', message: 'quantity 必須為正整數' });
   }

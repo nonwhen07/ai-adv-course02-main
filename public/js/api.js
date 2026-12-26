@@ -7,11 +7,11 @@ async function apiFetch(url, options = {}) {
 
   const res = await fetch(url, { ...options, headers });
 
-  if (res.status === 401) {
+  if (res.status === 401 && !url.startsWith('/api/auth/')) {
     localStorage.removeItem(Auth.TOKEN_KEY);
     localStorage.removeItem(Auth.USER_KEY);
     window.location.href = '/login';
-    return;
+    throw { status: res.status, data: await res.json() };
   }
 
   const data = await res.json();
