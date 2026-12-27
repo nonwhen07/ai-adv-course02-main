@@ -85,6 +85,7 @@ npm run openapi
 | [FEATURES.md](./FEATURES.md) | 功能列表與完成狀態（含行為描述） |
 | [TESTING.md](./TESTING.md) | 測試規範與指南 |
 | [ACCEPTANCE-01.md](./ACCEPTANCE-01.md) | 01 驗收紀錄與延後項目 |
+| [HANDOFF-02.md](./HANDOFF-02.md) | Course02 新 Session 交接入口 |
 | [CHANGELOG.md](./CHANGELOG.md) | 更新日誌 |
 | [plans/](./plans/) | 開發計畫目錄 |
 | [plans/archive/](./plans/archive/) | 已完成計畫歸檔 |
