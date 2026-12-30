@@ -1,0 +1,267 @@
+{
+  "version": "V3",
+  "date": "2026-12-31",
+  "page": "V3 全站設計",
+  "design": "flower-life.pen",
+  "entries": [
+    {
+      "name": "V3 設計規範與元件",
+      "nodeId": "o9q4Zq",
+      "width": 1440,
+      "height": 1600,
+      "screenshot": "screenshots/o9q4Zq.png"
+    },
+    {
+      "name": "V3 首頁與商品列表｜桌面",
+      "nodeId": "s1Gwhw",
+      "width": 1440,
+      "height": 2200,
+      "screenshot": "screenshots/s1Gwhw.png"
+    },
+    {
+      "name": "V3 首頁與商品列表｜行動",
+      "nodeId": "l70Qt",
+      "width": 390,
+      "height": 2572,
+      "screenshot": "screenshots/l70Qt.png"
+    },
+    {
+      "name": "V3 商品詳情｜桌面",
+      "nodeId": "Gr1b2",
+      "width": 1440,
+      "height": 1140,
+      "screenshot": "screenshots/Gr1b2.png"
+    },
+    {
+      "name": "V3 商品詳情｜行動",
+      "nodeId": "WXbqx",
+      "width": 390,
+      "height": 1560,
+      "screenshot": "screenshots/WXbqx.png"
+    },
+    {
+      "name": "V3 購物車｜桌面",
+      "nodeId": "B7QfwG",
+      "width": 1440,
+      "height": 1000,
+      "screenshot": "screenshots/B7QfwG.png"
+    },
+    {
+      "name": "V3 購物車｜行動",
+      "nodeId": "AGUIl",
+      "width": 390,
+      "height": 1240,
+      "screenshot": "screenshots/AGUIl.png"
+    },
+    {
+      "name": "V3 結帳｜桌面",
+      "nodeId": "V6DlxU",
+      "width": 1440,
+      "height": 1050,
+      "screenshot": "screenshots/V6DlxU.png"
+    },
+    {
+      "name": "V3 結帳｜行動",
+      "nodeId": "wRJm8",
+      "width": 390,
+      "height": 1390,
+      "screenshot": "screenshots/wRJm8.png"
+    },
+    {
+      "name": "V3 登入｜桌面",
+      "nodeId": "iHGKD",
+      "width": 1440,
+      "height": 1100,
+      "screenshot": "screenshots/iHGKD.png"
+    },
+    {
+      "name": "V3 登入｜行動",
+      "nodeId": "FnqA0",
+      "width": 390,
+      "height": 1080,
+      "screenshot": "screenshots/FnqA0.png"
+    },
+    {
+      "name": "V3 註冊｜桌面",
+      "nodeId": "GezeM",
+      "width": 1440,
+      "height": 1100,
+      "screenshot": "screenshots/GezeM.png"
+    },
+    {
+      "name": "V3 註冊｜行動",
+      "nodeId": "JI8Ck",
+      "width": 390,
+      "height": 1080,
+      "screenshot": "screenshots/JI8Ck.png"
+    },
+    {
+      "name": "V3 我的訂單｜桌面",
+      "nodeId": "PnIsa",
+      "width": 1440,
+      "height": 1100,
+      "screenshot": "screenshots/PnIsa.png"
+    },
+    {
+      "name": "V3 我的訂單｜行動",
+      "nodeId": "TPHIt",
+      "width": 390,
+      "height": 1300,
+      "screenshot": "screenshots/TPHIt.png"
+    },
+    {
+      "name": "V3 訂單詳情・待付款｜桌面",
+      "nodeId": "Gw5su",
+      "width": 1440,
+      "height": 1380,
+      "screenshot": "screenshots/Gw5su.png"
+    },
+    {
+      "name": "V3 訂單詳情・待付款｜行動",
+      "nodeId": "q7YPH",
+      "width": 390,
+      "height": 1710,
+      "screenshot": "screenshots/q7YPH.png"
+    },
+    {
+      "name": "V3 訂單詳情・已付款｜桌面",
+      "nodeId": "GmAVg",
+      "width": 1440,
+      "height": 1380,
+      "screenshot": "screenshots/GmAVg.png"
+    },
+    {
+      "name": "V3 訂單詳情・已付款｜行動",
+      "nodeId": "bO4ak",
+      "width": 390,
+      "height": 1710,
+      "screenshot": "screenshots/bO4ak.png"
+    },
+    {
+      "name": "V3 訂單詳情・付款失敗｜桌面",
+      "nodeId": "a2DFZu",
+      "width": 1440,
+      "height": 1380,
+      "screenshot": "screenshots/a2DFZu.png"
+    },
+    {
+      "name": "V3 訂單詳情・付款失敗｜行動",
+      "nodeId": "M0Qw0",
+      "width": 390,
+      "height": 1710,
+      "screenshot": "screenshots/M0Qw0.png"
+    },
+    {
+      "name": "V3 付款轉接｜桌面",
+      "nodeId": "jaYzq",
+      "width": 1440,
+      "height": 1080,
+      "screenshot": "screenshots/jaYzq.png"
+    },
+    {
+      "name": "V3 付款轉接｜行動",
+      "nodeId": "VAqSt",
+      "width": 390,
+      "height": 1040,
+      "screenshot": "screenshots/VAqSt.png"
+    },
+    {
+      "name": "V3 購物車為空｜桌面",
+      "nodeId": "EjBBb",
+      "width": 1440,
+      "height": 1080,
+      "screenshot": "screenshots/EjBBb.png"
+    },
+    {
+      "name": "V3 購物車為空｜行動",
+      "nodeId": "m6jnSj",
+      "width": 390,
+      "height": 1040,
+      "screenshot": "screenshots/m6jnSj.png"
+    },
+    {
+      "name": "V3 尚無訂單｜桌面",
+      "nodeId": "EYrqn",
+      "width": 1440,
+      "height": 1080,
+      "screenshot": "screenshots/EYrqn.png"
+    },
+    {
+      "name": "V3 尚無訂單｜行動",
+      "nodeId": "J9i8ve",
+      "width": 390,
+      "height": 1040,
+      "screenshot": "screenshots/J9i8ve.png"
+    },
+    {
+      "name": "V3 404 找不到頁面｜桌面",
+      "nodeId": "Q5xXPd",
+      "width": 1440,
+      "height": 1080,
+      "screenshot": "screenshots/Q5xXPd.png"
+    },
+    {
+      "name": "V3 404 找不到頁面｜行動",
+      "nodeId": "hrdFD",
+      "width": 390,
+      "height": 1040,
+      "screenshot": "screenshots/hrdFD.png"
+    },
+    {
+      "name": "V3 互動與例外狀態｜桌面",
+      "nodeId": "KFtGi",
+      "width": 1440,
+      "height": 1500,
+      "screenshot": "screenshots/KFtGi.png"
+    },
+    {
+      "name": "V3 互動與例外狀態｜行動",
+      "nodeId": "NcXV0",
+      "width": 390,
+      "height": 2420,
+      "screenshot": "screenshots/NcXV0.png"
+    },
+    {
+      "name": "V3 結帳欄位錯誤｜桌面",
+      "nodeId": "F9uzak",
+      "width": 1440,
+      "height": 1050,
+      "screenshot": "screenshots/F9uzak.png"
+    },
+    {
+      "name": "V3 結帳欄位錯誤｜行動",
+      "nodeId": "AwnO2",
+      "width": 390,
+      "height": 1390,
+      "screenshot": "screenshots/AwnO2.png"
+    },
+    {
+      "name": "V3 付款與資料例外｜桌面",
+      "nodeId": "byRsw",
+      "width": 1440,
+      "height": 1500,
+      "screenshot": "screenshots/byRsw.png"
+    },
+    {
+      "name": "V3 付款與資料例外｜行動",
+      "nodeId": "cI3jX",
+      "width": 390,
+      "height": 2420,
+      "screenshot": "screenshots/cI3jX.png"
+    },
+    {
+      "name": "V3 登入失敗｜桌面",
+      "nodeId": "WxTXX",
+      "width": 1440,
+      "height": 1100,
+      "screenshot": "screenshots/WxTXX.png"
+    },
+    {
+      "name": "V3 登入失敗｜行動",
+      "nodeId": "zgV0p",
+      "width": 390,
+      "height": 1080,
+      "screenshot": "screenshots/zgV0p.png"
+    }
+  ]
+}
