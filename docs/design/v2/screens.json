@@ -1,0 +1,92 @@
+{
+  "version": "Design V2",
+  "date": "2027-01-01",
+  "design": "../flower-life-v2.pen",
+  "entries": [
+    {
+      "name": "V2 桌面首頁",
+      "nodeId": "hgRi9",
+      "width": 1440,
+      "height": 4680,
+      "screenshot": "screenshots/hgRi9.png"
+    },
+    {
+      "name": "V2 Header 桌面",
+      "nodeId": "M6FHFb",
+      "width": 1440,
+      "height": 176,
+      "screenshot": "screenshots/M6FHFb.png"
+    },
+    {
+      "name": "V2 商品卡 桌面",
+      "nodeId": "QMtdK",
+      "width": 432,
+      "height": 610,
+      "screenshot": "screenshots/QMtdK.png"
+    },
+    {
+      "name": "V2 Footer 桌面",
+      "nodeId": "hZ7mT",
+      "width": 1440,
+      "height": 360,
+      "screenshot": "screenshots/hZ7mT.png"
+    },
+    {
+      "name": "V2 行動首頁",
+      "nodeId": "PHCDY",
+      "width": 390,
+      "height": 5410,
+      "screenshot": "screenshots/PHCDY.png"
+    },
+    {
+      "name": "V2 Header 行動",
+      "nodeId": "ejjYc",
+      "width": 390,
+      "height": 140,
+      "screenshot": "screenshots/ejjYc.png"
+    },
+    {
+      "name": "V2 商品卡 行動",
+      "nodeId": "OazTU",
+      "width": 168,
+      "height": 370,
+      "screenshot": "screenshots/OazTU.png"
+    },
+    {
+      "name": "V2 Footer 行動",
+      "nodeId": "oU8C2",
+      "width": 390,
+      "height": 450,
+      "screenshot": "screenshots/oU8C2.png"
+    },
+    {
+      "name": "V2 共用設計規範",
+      "nodeId": "T4HTKL",
+      "width": 1440,
+      "height": 1900,
+      "screenshot": "screenshots/T4HTKL.png"
+    }
+  ],
+  "details": [
+    {
+      "nodeId": "kC7Vo",
+      "name": "桌面開場",
+      "screenshot": "screenshots/kC7Vo.png"
+    },
+    {
+      "nodeId": "oEal8",
+      "name": "手機開場",
+      "screenshot": "screenshots/oEal8.png"
+    },
+    {
+      "nodeId": "GXvDr",
+      "name": "桌面選物段落",
+      "screenshot": "screenshots/GXvDr.png"
+    },
+    {
+      "nodeId": "lwqmM",
+      "name": "花藝旅誌段落",
+      "screenshot": "screenshots/lwqmM.png"
+    }
+  ]
+}
