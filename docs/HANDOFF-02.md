@@ -1,4 +1,9 @@
-# Course02 Session 交接
+# Course01 基底交接（歷史快照）
+
+> 2027-01-02 交接入口更新：Pencil Design V2.1 已通過人工及 AI 設計驗收。下一階段請以 [COURSE02-DESIGN-HANDOFF.md](COURSE02-DESIGN-HANDOFF.md) 為準，先提出首頁套皮、RWD 與既有功能整合計畫；不再等待 Figma 設計連結。
+>
+> 本文以下保留 2026-12-26 的 Course01 基底交接快照。舊分支／Commit、暫存、MCP 與 Skill 安裝狀態、未開始設計的描述及舊開場指令不代表目前狀態；接手時重新核對。既有商業契約與驗收限制仍參照 ACCEPTANCE-01.md。
+
 
 更新：2026-12-26。Course01 本機基底已達 Course02 開發條件；後續 UI 改版與 MCP 實驗在新 Session 另行確認範圍。
 

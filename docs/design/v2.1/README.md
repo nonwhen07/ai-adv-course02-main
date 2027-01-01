@@ -69,13 +69,13 @@ Stage A 已在固定的專案根目錄 workdir 下，完成 assets/ 與 src/ 兩
 
 本輪未執行功能、購物車、金流或 E2E 測試，未執行 Git commit、push 或合併。設計檢視不等同瀏覽器或功能驗收。
 
-人工驗收
+最終設計驗收（2027-01-02，已通過）
 
-- [ ] 桌面左側與手機上方的郵戳是否自然隨手蓋印，沒有水平排列、刻意對邊框或遮擋花藝主體。
-- [ ] 手機商品名稱與價格之間的留白是否合適，同列資訊與按鈕是否對齊，48 px 操作面積是否清楚。
-- [ ] 手機四段花藝旅誌是否更緊湊，同時保有紙張質感與編輯式閱讀節奏。
+- [x] 桌面左側與手機上方的郵戳是否自然隨手蓋印，沒有水平排列、刻意對邊框或遮擋花藝主體。
+- [x] 手機商品名稱與價格之間的留白是否合適，同列資訊與按鈕是否對齊，48 px 操作面積是否清楚。
+- [x] 手機四段花藝旅誌是否更緊湊，同時保有紙張質感與編輯式閱讀節奏。
 
-人工驗收可直接檢視：[桌面明信片](screenshots/postcard-desktop.png)、[手機明信片](screenshots/postcard-mobile.png)、[手機商品卡](screenshots/product-card-mobile.png)、[手機花藝旅誌](screenshots/journal-mobile.png)。
+已驗收項目可直接檢視：[桌面明信片](screenshots/postcard-desktop.png)、[手機明信片](screenshots/postcard-mobile.png)、[手機商品卡](screenshots/product-card-mobile.png)、[手機花藝旅誌](screenshots/journal-mobile.png)。
 
-目前狀態：V2.1 最終局部精修已完成，等待最終人工驗收；未進行前端套皮或 Git commit。
+目前狀態：V2.1 已通過人工及 AI 設計驗收，設計階段正式結束。前端套皮、RWD 與既有功能整合尚未實作。下一個 Session 請讀 [COURSE02-DESIGN-HANDOFF.md](../../COURSE02-DESIGN-HANDOFF.md)，先提出切版計畫與驗收標準；本次交接文件仍待人工審核。
 
