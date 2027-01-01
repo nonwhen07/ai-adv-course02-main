@@ -1,0 +1,174 @@
+{
+  "version": "Design V2.1",
+  "theme": "Botanical Journeys — 花藝生活與旅行記憶",
+  "design": "../flower-life-v2.1.pen",
+  "typography": {
+    "english_display": "Bodoni Moda",
+    "chinese_editorial": "Noto Serif TC",
+    "chinese_annotation": "LXGW WenKai TC",
+    "ecommerce_ui": "Noto Sans TC"
+  },
+  "constraintsAudit": {
+    "desktopPhotographs": 11,
+    "mobilePhotographs": 11,
+    "stampedPhotographsPerHome": 1,
+    "stampFrequencyPercent": 9.090909,
+    "desktopExposure": {
+      "source": [
+        116,
+        116
+      ],
+      "paperClip": [
+        300,
+        260
+      ],
+      "stampPosition": [
+        -94,
+        85
+      ],
+      "rotationRelativeToPostcard": 27,
+      "exposureAreaPercent": 34.52914632159221,
+      "measurement": "Area of rotated source rectangle intersecting postcard boundary"
+    },
+    "mobileExposure": {
+      "source": [
+        60,
+        60
+      ],
+      "paperClip": [
+        172,
+        194
+      ],
+      "stampPosition": [
+        100,
+        -48
+      ],
+      "rotationRelativeToPostcard": -31,
+      "exposureAreaPercent": 36.712359174151565,
+      "measurement": "Area of rotated source rectangle intersecting postcard boundary"
+    },
+    "stampsOnProductCards": 0
+  },
+  "entries": [
+    {
+      "id": "m5cTh",
+      "name": "V2.1 桌面首頁",
+      "file": "home-desktop.png",
+      "screenshot": "screenshots/home-desktop.png"
+    },
+    {
+      "id": "NsO0M",
+      "name": "V2.1 行動首頁",
+      "file": "home-mobile.png",
+      "screenshot": "screenshots/home-mobile.png"
+    },
+    {
+      "id": "OmJfi",
+      "name": "V2.1 共用設計規範",
+      "file": "design-system.png",
+      "screenshot": "screenshots/design-system.png"
+    },
+    {
+      "id": "NGfPh",
+      "name": "V2.1 局部質感與郵戳規範",
+      "file": "materials-guide.png",
+      "screenshot": "screenshots/materials-guide.png"
+    },
+    {
+      "id": "UpCkX",
+      "name": "V2.1 商品卡 桌面",
+      "file": "product-card-desktop.png",
+      "screenshot": "screenshots/product-card-desktop.png"
+    },
+    {
+      "id": "IwIFn",
+      "name": "V2.1 商品卡 行動",
+      "file": "product-card-mobile.png",
+      "screenshot": "screenshots/product-card-mobile.png"
+    },
+    {
+      "id": "HRI6T",
+      "name": "V2.1 Header 桌面",
+      "file": "header-desktop.png",
+      "screenshot": "screenshots/header-desktop.png"
+    },
+    {
+      "id": "eIPZT",
+      "name": "V2.1 Header 行動",
+      "file": "header-mobile.png",
+      "screenshot": "screenshots/header-mobile.png"
+    },
+    {
+      "id": "x1HcNw",
+      "name": "V2.1 Footer 桌面",
+      "file": "footer-desktop.png",
+      "screenshot": "screenshots/footer-desktop.png"
+    },
+    {
+      "id": "EI6zq",
+      "name": "V2.1 Footer 行動",
+      "file": "footer-mobile.png",
+      "screenshot": "screenshots/footer-mobile.png"
+    },
+    {
+      "id": "O0182",
+      "name": "桌面開場細節",
+      "file": "hero-desktop.png",
+      "screenshot": "screenshots/hero-desktop.png"
+    },
+    {
+      "id": "Xv0VD",
+      "name": "手機開場細節",
+      "file": "hero-mobile.png",
+      "screenshot": "screenshots/hero-mobile.png"
+    },
+    {
+      "id": "IhdMQ",
+      "name": "桌面選物段落",
+      "file": "products-desktop.png",
+      "screenshot": "screenshots/products-desktop.png"
+    },
+    {
+      "id": "jdIEr",
+      "name": "桌面花藝旅誌段落",
+      "file": "journal-desktop.png",
+      "screenshot": "screenshots/journal-desktop.png"
+    },
+    {
+      "id": "QQMRt",
+      "name": "桌面明信片細節",
+      "file": "postcard-desktop.png",
+      "screenshot": "screenshots/postcard-desktop.png"
+    },
+    {
+      "id": "TJmhR",
+      "name": "手機明信片細節",
+      "file": "postcard-mobile.png",
+      "screenshot": "screenshots/postcard-mobile.png"
+    },
+    {
+      "id": "vChkl",
+      "name": "手機花藝旅誌段落",
+      "file": "journal-mobile.png",
+      "screenshot": "screenshots/journal-mobile.png"
+    }
+  ],
+  "refinement": {
+    "date": "2027-01-02",
+    "status": "Final design refinement — awaiting human review",
+    "mobileProductCard": {
+      "height": 346,
+      "namePriceGap": 18,
+      "priceY": 252,
+      "buttonY": 290,
+      "buttonHeight": 48,
+      "rowPitch": 366
+    },
+    "mobileJournal": {
+      "height": 1158,
+      "paragraphPitch": 160,
+      "headingBodyGap": 13.4
+    },
+    "mobilePageHeight": 5142
+  }
+}

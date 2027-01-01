@@ -1,0 +1,4121 @@
+{
+  "version": "2.28",
+  "children": [
+    {
+      "type": "page",
+      "id": "page",
+      "name": "Design V2.1 — Botanical Journeys",
+      "children": [
+        {
+          "type": "frame",
+          "id": "OmJfi",
+          "x": 0,
+          "y": -3400,
+          "name": "V2.1 共用設計規範",
+          "width": 1440,
+          "height": 1900,
+          "fill": "$paper",
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "text",
+              "id": "q7fISw",
+              "x": 48,
+              "y": 30,
+              "name": "規範標題",
+              "width": 1200,
+              "fill": "$blue",
+              "fontFamily": "$editorial",
+              "fontSize": 78,
+              "fontWeight": "500",
+              "lineHeight": 1.45,
+              "content": "Flower Life",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "Utjyo",
+              "x": 48,
+              "y": 150,
+              "name": "規範副題",
+              "width": 1200,
+              "fill": "$blue",
+              "fontFamily": "$sans",
+              "fontSize": 30,
+              "fontWeight": "500",
+              "lineHeight": 1.45,
+              "content": "Design V2.1 / Botanical Journeys",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "uAjYF",
+              "x": 48,
+              "y": 219,
+              "name": "藝術指導",
+              "width": 1300,
+              "fill": "$ink",
+              "fontFamily": "$sans",
+              "fontSize": 23,
+              "fontWeight": "400",
+              "lineHeight": 1.45,
+              "content": "世界花藝的觀看方式，回到一束花的購買。",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "PgSUQ",
+              "x": 48,
+              "y": 310,
+              "name": "純白 / 閱讀底色",
+              "width": 200,
+              "height": 90,
+              "stroke": "$line",
+              "strokeWidth": 1,
+              "fill": "#FFFFFF",
+              "layout": "none",
+              "clip": true
+            },
+            {
+              "type": "text",
+              "id": "z5lRk",
+              "x": 48,
+              "y": 418,
+              "name": "色彩用途 0",
+              "width": 200,
+              "fill": "$ink",
+              "fontFamily": "$sans",
+              "fontSize": 14,
+              "fontWeight": "400",
+              "lineHeight": 1.45,
+              "content": "純白 / 閱讀底色",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "VSRQn",
+              "x": 48,
+              "y": 451,
+              "name": "色碼 0",
+              "width": 200,
+              "fill": "$muted",
+              "fontFamily": "$sans",
+              "fontSize": 14,
+              "fontWeight": "400",
+              "lineHeight": 1.45,
+              "content": "#FFFFFF",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "abdHJ",
+              "x": 272,
+              "y": 310,
+              "name": "鈷藍 / 品牌與操作",
+              "width": 200,
+              "height": 90,
+              "stroke": "$line",
+              "fill": "#243E90",
+              "layout": "none",
+              "clip": true
+            },
+            {
+              "type": "text",
+              "id": "nZKmS",
+              "x": 272,
+              "y": 418,
+              "name": "色彩用途 1",
+              "width": 200,
+              "fill": "$ink",
+              "fontFamily": "$sans",
+              "fontSize": 14,
+              "fontWeight": "400",
+              "lineHeight": 1.45,
+              "content": "鈷藍 / 品牌與操作",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "WzWes",
+              "x": 272,
+              "y": 451,
+              "name": "色碼 1",
+              "width": 200,
+              "fill": "$muted",
+              "fontFamily": "$sans",
+              "fontSize": 14,
+              "fontWeight": "400",
+              "lineHeight": 1.45,
+              "content": "#243E90",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "g95Mm",
+              "x": 496,
+              "y": 310,
+              "name": "花蕊黃 / 封面操作",
+              "width": 200,
+              "height": 90,
+              "stroke": "$line",
+              "fill": "#F5DA75",
+              "layout": "none",
+              "clip": true
+            },
+            {
+              "type": "text",
+              "id": "uRb0T",
+              "x": 496,
+              "y": 418,
+              "name": "色彩用途 2",
+              "width": 200,
+              "fill": "$ink",
+              "fontFamily": "$sans",
+              "fontSize": 14,
+              "fontWeight": "400",
+              "lineHeight": 1.45,
+              "content": "花蕊黃 / 封面操作",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "L51yG",
+              "x": 496,
+              "y": 451,
+              "name": "色碼 2",
+              "width": 200,
+              "fill": "$muted",
+              "fontFamily": "$sans",
+              "fontSize": 14,
+              "fontWeight": "400",
+              "lineHeight": 1.45,
+              "content": "#F5DA75",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "pRDOM",
+              "x": 720,
+              "y": 310,
+              "name": "花粉紅 / 編輯段落",
+              "width": 200,
+              "height": 90,
+              "stroke": "$line",
+              "fill": "#F2D2D9",
+              "layout": "none",
+              "clip": true
+            },
+            {
+              "type": "text",
+              "id": "J2BI5X",
+              "x": 720,
+              "y": 418,
+              "name": "色彩用途 3",
+              "width": 200,
+              "fill": "$ink",
+              "fontFamily": "$sans",
+              "fontSize": 14,
+              "fontWeight": "400",
+              "lineHeight": 1.45,
+              "content": "花粉紅 / 編輯段落",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "BfeP2",
+              "x": 720,
+              "y": 451,
+              "name": "色碼 3",
+              "width": 200,
+              "fill": "$muted",
+              "fontFamily": "$sans",
+              "fontSize": 14,
+              "fontWeight": "400",
+              "lineHeight": 1.45,
+              "content": "#F2D2D9",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "gnLHP",
+              "x": 944,
+              "y": 310,
+              "name": "墨藍 / 主要文字",
+              "width": 200,
+              "height": 90,
+              "stroke": "$line",
+              "fill": "#202B44",
+              "layout": "none",
+              "clip": true
+            },
+            {
+              "type": "text",
+              "id": "jv2o9",
+              "x": 944,
+              "y": 418,
+              "name": "色彩用途 4",
+              "width": 200,
+              "fill": "$ink",
+              "fontFamily": "$sans",
+              "fontSize": 14,
+              "fontWeight": "400",
+              "lineHeight": 1.45,
+              "content": "墨藍 / 主要文字",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "lCwZ4",
+              "x": 944,
+              "y": 451,
+              "name": "色碼 4",
+              "width": 200,
+              "fill": "$muted",
+              "fontFamily": "$sans",
+              "fontSize": 14,
+              "fontWeight": "400",
+              "lineHeight": 1.45,
+              "content": "#202B44",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "u9TBF",
+              "x": 1168,
+              "y": 310,
+              "name": "石灰 / 次要文字",
+              "width": 200,
+              "height": 90,
+              "stroke": "$line",
+              "fill": "#656C7A",
+              "layout": "none",
+              "clip": true
+            },
+            {
+              "type": "text",
+              "id": "CFlGx",
+              "x": 1168,
+              "y": 418,
+              "name": "色彩用途 5",
+              "width": 200,
+              "fill": "$ink",
+              "fontFamily": "$sans",
+              "fontSize": 14,
+              "fontWeight": "400",
+              "lineHeight": 1.45,
+              "content": "石灰 / 次要文字",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "CyumA",
+              "x": 1168,
+              "y": 451,
+              "name": "色碼 5",
+              "width": 200,
+              "fill": "$muted",
+              "fontFamily": "$sans",
+              "fontSize": 14,
+              "fontWeight": "400",
+              "lineHeight": 1.45,
+              "content": "#656C7A",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "tuq9b",
+              "x": 48,
+              "y": 534,
+              "name": "刊頭字體",
+              "width": 1320,
+              "fill": "$blue",
+              "fontFamily": "$editorial",
+              "fontSize": 82,
+              "fontWeight": "500",
+              "lineHeight": 1.45,
+              "content": "Botanical Journeys",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "blB0z",
+              "x": 48,
+              "y": 675,
+              "name": "中文字體",
+              "width": 1300,
+              "fill": "$blue",
+              "fontFamily": "$chineseEditorial",
+              "fontSize": 38,
+              "fontWeight": "500",
+              "lineHeight": 1.45,
+              "content": "讓生活，多一點遠方的花。",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "z4nQJd",
+              "x": 48,
+              "y": 760,
+              "name": "字體規範",
+              "width": 1300,
+              "fill": "$ink",
+              "fontFamily": "$sans",
+              "fontSize": 18,
+              "fontWeight": "400",
+              "lineHeight": 1.5,
+              "content": "Bodoni Moda：英文品牌、刊頭與編輯大字。\nNoto Serif TC：中文主標、編輯段落與花藝觀察。\nLXGW WenKai TC：照片旁註、明信片與手寫短句。\nNoto Sans TC：導覽、商品、價格、購物操作與表單。\n桌面刊頭126 / 手機73；中文主標36 / 31；商品名稱22 / 16。",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "bIOUM",
+              "x": 48,
+              "y": 922,
+              "name": "版式標題",
+              "width": 1200,
+              "fill": "$blue",
+              "fontFamily": "$sans",
+              "fontSize": 28,
+              "fontWeight": "500",
+              "lineHeight": 1.45,
+              "content": "版式與影像",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "BrfzH",
+              "x": 48,
+              "y": 982,
+              "name": "版式規範",
+              "width": 1300,
+              "fill": "$ink",
+              "fontFamily": "$sans",
+              "fontSize": 18,
+              "fontWeight": "400",
+              "lineHeight": 1.45,
+              "content": "桌面1440：邊界48，三欄商品，每欄432、欄距24。首格編輯導讀與8張商品卡共用格線。\n手機390：邊界20，雙欄商品，每欄168、欄距14。編輯導讀先讀，商品依原順序排列。\n間距級距8 / 16 / 24 / 32 / 48 / 64 / 96；內文左對齊，刊頭保持完整字形。\n照片直接展示，不套統一圓角；明信片只出現一次，與照片說明一起成組。",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "jYxBy",
+              "x": 48,
+              "y": 1204,
+              "name": "互動標題",
+              "width": 1200,
+              "fill": "$blue",
+              "fontFamily": "$sans",
+              "fontSize": 28,
+              "fontWeight": "500",
+              "lineHeight": 1.45,
+              "content": "操作與可讀性",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "EySEg",
+              "x": 48,
+              "y": 1274,
+              "name": "V2.1 主要操作",
+              "width": 240,
+              "height": 48,
+              "stroke": "$blue",
+              "fill": "$blue",
+              "cornerRadius": 3,
+              "reusable": true,
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "J6xjY",
+                  "x": 10,
+                  "y": 12,
+                  "name": "操作文字",
+                  "width": 220,
+                  "fill": "$white",
+                  "fontFamily": "$sans",
+                  "fontSize": 16,
+                  "fontWeight": "500",
+                  "lineHeight": 1.45,
+                  "textAlign": "center",
+                  "content": "加入購物車",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "B0FDRq",
+              "x": 336,
+              "y": 1274,
+              "name": "V2.1 次要操作",
+              "width": 240,
+              "height": 48,
+              "stroke": "$blue",
+              "strokeWidth": 1,
+              "fill": "$paper",
+              "cornerRadius": 3,
+              "reusable": true,
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "X0eOU",
+                  "x": 10,
+                  "y": 12,
+                  "name": "操作文字",
+                  "width": 220,
+                  "fill": "$blue",
+                  "fontFamily": "$sans",
+                  "fontSize": 16,
+                  "fontWeight": "500",
+                  "lineHeight": 1.45,
+                  "textAlign": "center",
+                  "content": "加入購物車",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "KO6Cb",
+              "x": 624,
+              "y": 1274,
+              "name": "V2.1 封面操作",
+              "width": 240,
+              "height": 48,
+              "stroke": "$blue",
+              "fill": "$yellow",
+              "cornerRadius": 3,
+              "reusable": true,
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "HsBRF",
+                  "x": 10,
+                  "y": 12,
+                  "name": "操作文字",
+                  "width": 220,
+                  "fill": "$blue",
+                  "fontFamily": "$sans",
+                  "fontSize": 16,
+                  "fontWeight": "500",
+                  "lineHeight": 1.45,
+                  "textAlign": "center",
+                  "content": "挑選花禮",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ZXpz2",
+              "x": 912,
+              "y": 1274,
+              "name": "V2.1 焦點操作",
+              "width": 240,
+              "height": 48,
+              "stroke": "$blue",
+              "strokeWidth": 2,
+              "fill": "$paper",
+              "cornerRadius": 3,
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "xMzdE",
+                  "x": 10,
+                  "y": 12,
+                  "name": "操作文字",
+                  "width": 220,
+                  "fill": "$blue",
+                  "fontFamily": "$sans",
+                  "fontSize": 16,
+                  "fontWeight": "500",
+                  "lineHeight": 1.45,
+                  "textAlign": "center",
+                  "content": "鍵盤焦點",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "z3b8I",
+              "x": 48,
+              "y": 1362,
+              "name": "V2.1 加購處理中",
+              "width": 240,
+              "height": 48,
+              "stroke": "$blue",
+              "strokeWidth": 1,
+              "fill": "#E9EDF6",
+              "cornerRadius": 3,
+              "reusable": true,
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "RUzZB",
+                  "x": 10,
+                  "y": 12,
+                  "name": "操作文字",
+                  "width": 220,
+                  "fill": "$blue",
+                  "fontFamily": "$sans",
+                  "fontSize": 16,
+                  "fontWeight": "500",
+                  "lineHeight": 1.45,
+                  "textAlign": "center",
+                  "content": "加入中…",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "L5cob",
+              "x": 336,
+              "y": 1362,
+              "name": "V2.1 售完操作",
+              "width": 240,
+              "height": 48,
+              "stroke": "$blue",
+              "fill": "#E9EDF6",
+              "cornerRadius": 3,
+              "reusable": true,
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "pxfNf",
+                  "x": 10,
+                  "y": 12,
+                  "name": "操作文字",
+                  "width": 220,
+                  "fill": "$muted",
+                  "fontFamily": "$sans",
+                  "fontSize": 16,
+                  "fontWeight": "500",
+                  "lineHeight": 1.45,
+                  "textAlign": "center",
+                  "content": "已售完",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "QKvWC",
+              "x": 48,
+              "y": 1460,
+              "name": "操作規範",
+              "width": 1300,
+              "fill": "$ink",
+              "fontFamily": "$sans",
+              "fontSize": 19,
+              "fontWeight": "400",
+              "lineHeight": 1.45,
+              "content": "控制高度48px；鍵盤焦點用2px鈷藍框與3px外間距。\n手機商品名與價格間距約18px；同列名稱、價格、按鈕維持對齊。\n目前名稱均單行；未來長名稱按同列最長內容共用列高，不截字。\n旅誌標題與內文相距約13px，段落起點間距160px。",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "q1DgSh",
+              "x": 48,
+              "y": 1630,
+              "name": "回應式規範",
+              "width": 1300,
+              "fill": "$ink",
+              "fontFamily": "$sans",
+              "fontSize": 18,
+              "fontWeight": "400",
+              "lineHeight": 1.45,
+              "content": "≥1024：三欄；768–1023：兩欄較寬商品卡；<768：兩欄緊湊商品卡。\n手機重新排列刊頭、攝影與封面導讀；明信片縮小並留在內容流。\n僅既有商品、購物車、登入與訂單入口；花藝筆記是頁內內容。\n照片與商品名稱前往商品詳情，加購沿用現有操作；不加入新商品分類或配送承諾。",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "OhNNC",
+              "x": 48,
+              "y": 1815,
+              "name": "會員導覽條件",
+              "width": 1300,
+              "fill": "$ink",
+              "fontFamily": "$sans",
+              "fontSize": 16,
+              "fontWeight": "400",
+              "lineHeight": 1.45,
+              "content": "會員狀態沿用既有行為：登入後提供我的訂單、姓名與登出；訪客保留登入入口。",
+              "textGrowth": "fixed-width"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "HRI6T",
+          "x": 0,
+          "y": -1320,
+          "name": "V2.1 Header 桌面",
+          "width": 1440,
+          "height": 176,
+          "fill": "$paper",
+          "reusable": true,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "text",
+              "id": "FRprm",
+              "x": 48,
+              "y": 34,
+              "name": "英文品牌",
+              "width": 470,
+              "fill": "$blue",
+              "fontFamily": "$editorial",
+              "fontSize": 62,
+              "fontWeight": "600",
+              "lineHeight": 1.45,
+              "content": "Flower Life",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "x2hvY",
+              "x": 530,
+              "y": 67,
+              "name": "中文品牌",
+              "width": 180,
+              "fill": "$blue",
+              "fontFamily": "$chineseEditorial",
+              "fontSize": 18,
+              "fontWeight": "500",
+              "lineHeight": 1.65,
+              "content": "花漾生活",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "QrZo8",
+              "x": 835,
+              "y": 68,
+              "name": "商品列表入口",
+              "width": 120,
+              "fill": "$ink",
+              "fontFamily": "$sans",
+              "fontSize": 16,
+              "fontWeight": "400",
+              "lineHeight": 1.45,
+              "content": "商品列表",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "xIFXw",
+              "x": 1005,
+              "y": 68,
+              "name": "購物車入口",
+              "width": 140,
+              "fill": "$ink",
+              "fontFamily": "$sans",
+              "fontSize": 16,
+              "fontWeight": "400",
+              "lineHeight": 1.45,
+              "content": "購物車 0",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "id": "VAh0r",
+              "type": "ref",
+              "ref": "B0FDRq",
+              "name": "登入按鈕",
+              "x": 1218,
+              "y": 56,
+              "width": 174,
+              "height": 48,
+              "descendants": {
+                "X0eOU": {
+                  "content": "登入",
+                  "width": 154
+                }
+              }
+            },
+            {
+              "type": "rectangle",
+              "id": "K4kwtF",
+              "x": 48,
+              "y": 151,
+              "name": "品牌導覽分隔",
+              "width": 1344,
+              "height": 2,
+              "fill": "$blue"
+            },
+            {
+              "type": "frame",
+              "id": "GGoqL",
+              "x": 835,
+              "y": 54,
+              "name": "商品列表點擊範圍",
+              "context": "既有頁面連結，切版保留48px高操作區。",
+              "width": 140,
+              "height": 48,
+              "fill": "#FFFFFF00",
+              "layout": "none",
+              "clip": true
+            },
+            {
+              "type": "frame",
+              "id": "B2b7Vc",
+              "x": 1005,
+              "y": 54,
+              "name": "購物車點擊範圍",
+              "context": "既有頁面連結，切版保留48px高操作區。",
+              "width": 140,
+              "height": 48,
+              "fill": "#FFFFFF00",
+              "layout": "none",
+              "clip": true
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "UpCkX",
+          "x": 1570,
+          "y": -1320,
+          "name": "V2.1 商品卡 桌面",
+          "context": "照片與商品名稱導向既有商品詳情；加購使用現有購物車功能。",
+          "width": 432,
+          "height": 610,
+          "fill": "$paper",
+          "reusable": true,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "rectangle",
+              "id": "c6KGs",
+              "x": 0,
+              "y": 0,
+              "name": "商品影像",
+              "width": 432,
+              "height": 400,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "https://images.unsplash.com/photo-1565279445322-30ab5314ff94?w=900",
+                "mode": "cover"
+              }
+            },
+            {
+              "type": "text",
+              "id": "ppmUQ",
+              "x": 0,
+              "y": 420,
+              "name": "商品名稱",
+              "width": 432,
+              "fill": "$ink",
+              "fontFamily": "$sans",
+              "fontSize": 22,
+              "fontWeight": "500",
+              "lineHeight": 1.45,
+              "content": "粉色玫瑰花束",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "bMbWK",
+              "x": 0,
+              "y": 466,
+              "name": "商品簡述",
+              "width": 432,
+              "fill": "$muted",
+              "fontFamily": "$sans",
+              "fontSize": 14,
+              "fontWeight": "400",
+              "lineHeight": 1.45,
+              "content": "20 朵粉色玫瑰，包起想說的心意。",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "w8TcC",
+              "x": 44,
+              "y": 543,
+              "name": "商品價格",
+              "width": 184,
+              "fill": "$blue",
+              "fontFamily": "$sans",
+              "fontSize": 23,
+              "fontWeight": "500",
+              "lineHeight": 1.45,
+              "content": "1,680",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "id": "M8QzM",
+              "type": "ref",
+              "ref": "B0FDRq",
+              "name": "商品加購操作",
+              "x": 252,
+              "y": 530,
+              "width": 180,
+              "height": 48,
+              "descendants": {
+                "X0eOU": {
+                  "content": "加入購物車",
+                  "width": 160
+                }
+              }
+            },
+            {
+              "type": "text",
+              "id": "TDxBi",
+              "x": 0,
+              "y": 550,
+              "name": "價格幣別",
+              "width": 40,
+              "fill": "$blue",
+              "fontFamily": "$sans",
+              "fontSize": 15,
+              "fontWeight": "500",
+              "lineHeight": 1.45,
+              "content": "NT$",
+              "textGrowth": "fixed-width"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "x1HcNw",
+          "x": 0,
+          "y": -1000,
+          "name": "V2.1 Footer 桌面",
+          "width": 1440,
+          "height": 360,
+          "fill": "$blue",
+          "reusable": true,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "text",
+              "id": "Xq6ea",
+              "x": 48,
+              "y": 26,
+              "name": "頁尾英文品牌",
+              "width": 900,
+              "fill": "$yellow",
+              "fontFamily": "$editorial",
+              "fontSize": 106,
+              "fontWeight": "500",
+              "lineHeight": 1.45,
+              "content": "Flower Life",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "W9El4",
+              "x": 1050,
+              "y": 72,
+              "name": "頁尾中文品牌",
+              "width": 340,
+              "fill": "$white",
+              "fontFamily": "$chineseEditorial",
+              "fontSize": 24,
+              "fontWeight": "500",
+              "lineHeight": 1.65,
+              "content": "花漾生活",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "dWEnX",
+              "x": 48,
+              "y": 195,
+              "name": "品牌結語",
+              "width": 800,
+              "fill": "$white",
+              "fontFamily": "$sans",
+              "fontSize": 20,
+              "fontWeight": "400",
+              "lineHeight": 1.45,
+              "content": "世界的花藝靈感，日常的一束花。",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "M5TrW",
+              "x": 48,
+              "y": 268,
+              "name": "商品頁連結",
+              "width": 180,
+              "fill": "$white",
+              "fontFamily": "$sans",
+              "fontSize": 16,
+              "fontWeight": "400",
+              "lineHeight": 1.45,
+              "content": "商品列表",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "cnoSf",
+              "x": 258,
+              "y": 268,
+              "name": "購物車連結",
+              "width": 180,
+              "fill": "$white",
+              "fontFamily": "$sans",
+              "fontSize": 16,
+              "fontWeight": "400",
+              "lineHeight": 1.45,
+              "content": "購物車",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "P5T3a",
+              "x": 468,
+              "y": 268,
+              "name": "訂單連結",
+              "width": 180,
+              "fill": "$white",
+              "fontFamily": "$sans",
+              "fontSize": 16,
+              "fontWeight": "400",
+              "lineHeight": 1.45,
+              "content": "我的訂單",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "Ywvda",
+              "x": 678,
+              "y": 268,
+              "name": "登入連結",
+              "width": 180,
+              "fill": "$white",
+              "fontFamily": "$sans",
+              "fontSize": 16,
+              "fontWeight": "400",
+              "lineHeight": 1.45,
+              "content": "登入",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "egdhD",
+              "x": 1050,
+              "y": 284,
+              "name": "版權",
+              "width": 340,
+              "fill": "$white",
+              "fontFamily": "$sans",
+              "fontSize": 14,
+              "fontWeight": "400",
+              "lineHeight": 1.45,
+              "content": "© 2027 Flower Life",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "nhozu",
+              "x": 48,
+              "y": 234,
+              "name": "運費說明",
+              "width": 950,
+              "fill": "$white",
+              "fontFamily": "$sans",
+              "fontSize": 14,
+              "fontWeight": "400",
+              "lineHeight": 1.45,
+              "content": "商品滿 NT$ 500 免運，未滿運費 NT$ 150。",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "DEddY",
+              "x": 48,
+              "y": 255,
+              "name": "商品列表點擊範圍",
+              "context": "既有頁面連結，切版保留48px高操作區。",
+              "width": 180,
+              "height": 48,
+              "fill": "#FFFFFF00",
+              "layout": "none",
+              "clip": true
+            },
+            {
+              "type": "frame",
+              "id": "uYscI",
+              "x": 258,
+              "y": 255,
+              "name": "購物車點擊範圍",
+              "context": "既有頁面連結，切版保留48px高操作區。",
+              "width": 180,
+              "height": 48,
+              "fill": "#FFFFFF00",
+              "layout": "none",
+              "clip": true
+            },
+            {
+              "type": "frame",
+              "id": "HSomp",
+              "x": 468,
+              "y": 255,
+              "name": "我的訂單點擊範圍",
+              "context": "既有頁面連結，切版保留48px高操作區。",
+              "width": 180,
+              "height": 48,
+              "fill": "#FFFFFF00",
+              "layout": "none",
+              "clip": true
+            },
+            {
+              "type": "frame",
+              "id": "cW1Hf",
+              "x": 678,
+              "y": 255,
+              "name": "登入點擊範圍",
+              "context": "既有頁面連結，切版保留48px高操作區。",
+              "width": 180,
+              "height": 48,
+              "fill": "#FFFFFF00",
+              "layout": "none",
+              "clip": true
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "eIPZT",
+          "x": 0,
+          "y": -500,
+          "name": "V2.1 Header 行動",
+          "width": 390,
+          "height": 140,
+          "fill": "$paper",
+          "reusable": true,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "text",
+              "id": "Gkepk",
+              "x": 20,
+              "y": 12,
+              "name": "英文品牌",
+              "width": 242,
+              "fill": "$blue",
+              "fontFamily": "$editorial",
+              "fontSize": 43,
+              "fontWeight": "600",
+              "lineHeight": 1.45,
+              "content": "Flower Life",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "t5tZz",
+              "x": 276,
+              "y": 32,
+              "name": "中文品牌",
+              "width": 94,
+              "fill": "$blue",
+              "fontFamily": "$chineseEditorial",
+              "fontSize": 14,
+              "fontWeight": "500",
+              "lineHeight": 1.65,
+              "content": "花漾生活",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "sXSfM",
+              "x": 20,
+              "y": 91,
+              "name": "商品列表入口",
+              "width": 120,
+              "fill": "$ink",
+              "fontFamily": "$sans",
+              "fontSize": 15,
+              "fontWeight": "400",
+              "lineHeight": 1.45,
+              "content": "商品列表",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "uyAC5",
+              "x": 166,
+              "y": 91,
+              "name": "購物車入口",
+              "width": 110,
+              "fill": "$ink",
+              "fontFamily": "$sans",
+              "fontSize": 15,
+              "fontWeight": "400",
+              "lineHeight": 1.45,
+              "content": "購物車 0",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "a3T6de",
+              "x": 330,
+              "y": 91,
+              "name": "登入入口",
+              "width": 40,
+              "fill": "$ink",
+              "fontFamily": "$sans",
+              "fontSize": 15,
+              "fontWeight": "400",
+              "lineHeight": 1.45,
+              "content": "登入",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "rectangle",
+              "id": "ZyP7U",
+              "x": 20,
+              "y": 138,
+              "name": "導覽分隔",
+              "width": 350,
+              "height": 2,
+              "fill": "$blue"
+            },
+            {
+              "type": "frame",
+              "id": "i8hNn",
+              "x": 20,
+              "y": 78,
+              "name": "商品列表入口點擊範圍",
+              "context": "透明48px點擊區；切版需作為可聚焦連結。",
+              "width": 120,
+              "height": 48,
+              "fill": "#FFFFFF00",
+              "layout": "none",
+              "clip": true
+            },
+            {
+              "type": "frame",
+              "id": "GOcAp",
+              "x": 166,
+              "y": 78,
+              "name": "購物車入口點擊範圍",
+              "context": "透明48px點擊區；切版需作為可聚焦連結。",
+              "width": 120,
+              "height": 48,
+              "fill": "#FFFFFF00",
+              "layout": "none",
+              "clip": true
+            },
+            {
+              "type": "frame",
+              "id": "qKtZR",
+              "x": 330,
+              "y": 78,
+              "name": "登入入口點擊範圍",
+              "context": "透明48px點擊區；切版需作為可聚焦連結。",
+              "width": 44,
+              "height": 48,
+              "fill": "#FFFFFF00",
+              "layout": "none",
+              "clip": true
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "IwIFn",
+          "x": 470,
+          "y": -500,
+          "name": "V2.1 商品卡 行動",
+          "width": 168,
+          "height": 346,
+          "fill": "$paper",
+          "reusable": true,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "rectangle",
+              "id": "IkuhV",
+              "x": 0,
+              "y": 0,
+              "name": "商品影像",
+              "width": 168,
+              "height": 196,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "https://images.unsplash.com/photo-1565279445322-30ab5314ff94?w=900",
+                "mode": "cover"
+              }
+            },
+            {
+              "type": "text",
+              "id": "IjgN1",
+              "x": 0,
+              "y": 211,
+              "name": "商品名稱",
+              "width": 168,
+              "fill": "$ink",
+              "fontFamily": "$sans",
+              "fontSize": 16,
+              "fontWeight": "500",
+              "lineHeight": 1.45,
+              "content": "粉色玫瑰花束",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "puRmb",
+              "x": 0,
+              "y": 252,
+              "name": "商品價格",
+              "width": 168,
+              "fill": "$blue",
+              "fontFamily": "$sans",
+              "fontSize": 18,
+              "fontWeight": "500",
+              "lineHeight": 1.45,
+              "content": "NT$ 1,680",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "id": "LduUI",
+              "type": "ref",
+              "ref": "B0FDRq",
+              "name": "加入購物車按鈕",
+              "x": 0,
+              "y": 290,
+              "width": 168,
+              "height": 48,
+              "descendants": {
+                "X0eOU": {
+                  "content": "加入購物車",
+                  "width": 148
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "EI6zq",
+          "x": 700,
+          "y": -500,
+          "name": "V2.1 Footer 行動",
+          "width": 390,
+          "height": 450,
+          "fill": "$blue",
+          "reusable": true,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "text",
+              "id": "yF2zO",
+              "x": 20,
+              "y": 28,
+              "name": "頁尾英文品牌",
+              "width": 350,
+              "fill": "$yellow",
+              "fontFamily": "$editorial",
+              "fontSize": 58,
+              "fontWeight": "500",
+              "lineHeight": 1.45,
+              "content": "Flower Life",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "T8aXa",
+              "x": 20,
+              "y": 124,
+              "name": "頁尾中文品牌",
+              "width": 350,
+              "fill": "$white",
+              "fontFamily": "$chineseEditorial",
+              "fontSize": 21,
+              "fontWeight": "500",
+              "lineHeight": 1.65,
+              "content": "花漾生活",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "PMd3L",
+              "x": 20,
+              "y": 177,
+              "name": "品牌結語",
+              "width": 350,
+              "fill": "$white",
+              "fontFamily": "$sans",
+              "fontSize": 18,
+              "fontWeight": "400",
+              "lineHeight": 1.45,
+              "content": "世界的花藝靈感，\n日常的一束花。",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "d0rMv",
+              "x": 20,
+              "y": 282,
+              "name": "商品頁連結",
+              "width": 150,
+              "fill": "$white",
+              "fontFamily": "$sans",
+              "fontSize": 16,
+              "fontWeight": "400",
+              "lineHeight": 1.45,
+              "content": "商品列表",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "NMOZr",
+              "x": 215,
+              "y": 282,
+              "name": "購物車連結",
+              "width": 155,
+              "fill": "$white",
+              "fontFamily": "$sans",
+              "fontSize": 16,
+              "fontWeight": "400",
+              "lineHeight": 1.45,
+              "content": "購物車",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "Y1em4h",
+              "x": 20,
+              "y": 337,
+              "name": "訂單連結",
+              "width": 150,
+              "fill": "$white",
+              "fontFamily": "$sans",
+              "fontSize": 16,
+              "fontWeight": "400",
+              "lineHeight": 1.45,
+              "content": "我的訂單",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "oMXM0",
+              "x": 215,
+              "y": 337,
+              "name": "登入連結",
+              "width": 155,
+              "fill": "$white",
+              "fontFamily": "$sans",
+              "fontSize": 16,
+              "fontWeight": "400",
+              "lineHeight": 1.45,
+              "content": "登入",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "kFdK2",
+              "x": 20,
+              "y": 402,
+              "name": "版權",
+              "width": 350,
+              "fill": "$white",
+              "fontFamily": "$sans",
+              "fontSize": 14,
+              "fontWeight": "400",
+              "lineHeight": 1.45,
+              "content": "© 2027 Flower Life",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "b7mcxF",
+              "x": 20,
+              "y": 245,
+              "name": "運費說明",
+              "width": 350,
+              "fill": "$white",
+              "fontFamily": "$sans",
+              "fontSize": 13,
+              "fontWeight": "400",
+              "lineHeight": 1.45,
+              "content": "商品滿 NT$ 500 免運，未滿運費 NT$ 150。",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "E4c55",
+              "x": 20,
+              "y": 269,
+              "name": "商品列表點擊範圍",
+              "width": 155,
+              "height": 48,
+              "fill": "#FFFFFF00",
+              "layout": "none",
+              "clip": true
+            },
+            {
+              "type": "frame",
+              "id": "cNQA0",
+              "x": 215,
+              "y": 269,
+              "name": "購物車點擊範圍",
+              "width": 155,
+              "height": 48,
+              "fill": "#FFFFFF00",
+              "layout": "none",
+              "clip": true
+            },
+            {
+              "type": "frame",
+              "id": "eDTsj",
+              "x": 20,
+              "y": 324,
+              "name": "我的訂單點擊範圍",
+              "width": 155,
+              "height": 48,
+              "fill": "#FFFFFF00",
+              "layout": "none",
+              "clip": true
+            },
+            {
+              "type": "frame",
+              "id": "dW5El",
+              "x": 215,
+              "y": 324,
+              "name": "登入點擊範圍",
+              "width": 155,
+              "height": 48,
+              "fill": "#FFFFFF00",
+              "layout": "none",
+              "clip": true
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "m5cTh",
+          "x": 0,
+          "y": 0,
+          "name": "V2.1 桌面首頁",
+          "width": 1440,
+          "height": 4680,
+          "fill": "$paper",
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "id": "UExtt",
+              "type": "ref",
+              "ref": "HRI6T",
+              "name": "首頁桌面 Header",
+              "x": 0,
+              "y": 0
+            },
+            {
+              "type": "frame",
+              "id": "O0182",
+              "x": 0,
+              "y": 185,
+              "name": "V2.1 首頁開場",
+              "width": 1440,
+              "height": 960,
+              "fill": "$paper",
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "ciolX",
+                  "x": 48,
+                  "y": 0,
+                  "name": "品牌主題",
+                  "width": 900,
+                  "fill": "$blue",
+                  "fontFamily": "$chineseEditorial",
+                  "fontSize": 22,
+                  "fontWeight": "500",
+                  "lineHeight": 1.65,
+                  "content": "花漾生活・世界花藝旅誌",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "WHBk7",
+                  "x": 40,
+                  "y": 45,
+                  "name": "主題刊頭",
+                  "width": 1370,
+                  "effect": {
+                    "type": "shader",
+                    "url": "v2.1/shaders/grain.glsl",
+                    "enabled": false
+                  },
+                  "fill": [
+                    "$blue",
+                    {
+                      "type": "shader",
+                      "opacity": 0.24,
+                      "enabled": true,
+                      "url": "v2.1/shaders/paper.glsl",
+                      "uniforms": {
+                        "u_color": "#243E90",
+                        "u_fibres": 0.08,
+                        "u_mottle": 0.08,
+                        "u_scale": 0.8
+                      }
+                    }
+                  ],
+                  "fontFamily": "$editorial",
+                  "fontSize": 126,
+                  "fontWeight": "500",
+                  "lineHeight": 1.45,
+                  "content": "Botanical Journeys",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "BkJze",
+                  "x": 48,
+                  "y": 240,
+                  "name": "花店旅誌主攝影",
+                  "width": 1344,
+                  "height": 620,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "v2.1/assets/florist.png",
+                    "mode": "cover"
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "R3F2U",
+                  "x": 80,
+                  "y": 535,
+                  "name": "封面導讀",
+                  "width": 500,
+                  "height": 275,
+                  "fill": "$blue",
+                  "layout": "none",
+                  "clip": true,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "B1FOl",
+                      "x": 28,
+                      "y": 24,
+                      "name": "中文主標",
+                      "width": 444,
+                      "fill": "$white",
+                      "fontFamily": "$chineseEditorial",
+                      "fontSize": 36,
+                      "fontWeight": "500",
+                      "lineHeight": 1.55,
+                      "content": "讓生活，\n多一點遠方的花。",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "CdSOY",
+                      "x": 28,
+                      "y": 155,
+                      "name": "封面內文",
+                      "width": 444,
+                      "fill": "$white",
+                      "fontFamily": "$sans",
+                      "fontSize": 16,
+                      "fontWeight": "400",
+                      "lineHeight": 1.45,
+                      "content": "從世界花藝的風景，找到日常裡的一束。",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "id": "Uhe0j",
+                      "type": "ref",
+                      "ref": "KO6Cb",
+                      "name": "挑選花禮按鈕",
+                      "x": 28,
+                      "y": 207,
+                      "width": 220,
+                      "height": 48,
+                      "descendants": {
+                        "HsBRF": {
+                          "content": "挑選花禮",
+                          "width": 200
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "QQMRt",
+                  "x": 1020,
+                  "y": 645,
+                  "name": "V2.1 明信片視覺",
+                  "rotation": -4,
+                  "width": 300,
+                  "height": 260,
+                  "fill": "#FFFFFF00",
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "path",
+                      "id": "jTmVI",
+                      "x": 0,
+                      "y": 0,
+                      "name": "局部撕紙紙張",
+                      "width": 300,
+                      "height": 260,
+                      "fill": [
+                        "$yellow",
+                        {
+                          "type": "shader",
+                          "opacity": 0.52,
+                          "enabled": true,
+                          "url": "v2.1/shaders/paper.glsl",
+                          "uniforms": {
+                            "u_color": "#F5DA75",
+                            "u_fibres": 0.14,
+                            "u_mottle": 0.12,
+                            "u_scale": 1
+                          }
+                        }
+                      ],
+                      "geometry": "M0 0l300 0 0 257-6 3-6-2-6 1-6-3-6 2-6 2-6-3-6 2-6-4-6 3-6 1-6 1-6-2-6 1-6-3-6 2-6 2-6-3-6 2-6-4-6 3-6 1-6 1-6-2-6 1-6-3-6 2-6 2-6-3-6 2-6-4-6 3-6 1-6 1-6-2-6 1-6-3-6 2-6 2-6-3-6 2-6-4-6 3-6 1-6 1-6-2-6 1-6-3-6 2-6 0z",
+                      "viewBox": [
+                        0,
+                        0,
+                        300,
+                        260
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "DgZ4r",
+                      "x": 16,
+                      "y": 16,
+                      "name": "花藝留白攝影",
+                      "width": 268,
+                      "height": 164,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "v2.1/assets/ikebana.png",
+                        "mode": "cover"
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "id": "r6y1b",
+                      "x": 16,
+                      "y": 194,
+                      "name": "明信片短句",
+                      "width": 268,
+                      "fill": "$blue",
+                      "fontFamily": "$annotation",
+                      "fontSize": 17,
+                      "fontWeight": "400",
+                      "lineHeight": 1.5,
+                      "content": "帶一點花的風景回家。",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "sPDbD",
+                      "x": 0,
+                      "y": 0,
+                      "name": "V2.1 桌面郵戳局部",
+                      "context": "按紙框邊界自然裁切；郵戳相對紙框獨立旋轉27°；可見原稿面積小於50%。",
+                      "width": 300,
+                      "height": 260,
+                      "fill": "#FFFFFF00",
+                      "layout": "none",
+                      "clip": true,
+                      "children": [
+                        {
+                          "id": "OLLKw",
+                          "type": "ref",
+                          "ref": "TyirY",
+                          "name": "郵戳油墨片段",
+                          "x": -94,
+                          "y": 85,
+                          "opacity": 0.48,
+                          "enabled": true,
+                          "rotation": 27
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "AEdZn",
+                  "x": 48,
+                  "y": 888,
+                  "name": "攝影旁註",
+                  "width": 900,
+                  "fill": "$muted",
+                  "fontFamily": "$annotation",
+                  "fontSize": 14,
+                  "fontWeight": "400",
+                  "lineHeight": 1.5,
+                  "content": "花藝靈感，從街角開始。",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "jdIEr",
+              "x": 0,
+              "y": 3540,
+              "name": "V2.1 花藝旅誌段落",
+              "width": 1440,
+              "height": 680,
+              "fill": [
+                "$pink",
+                {
+                  "type": "shader",
+                  "opacity": 0.35,
+                  "enabled": true,
+                  "url": "v2.1/shaders/paper.glsl",
+                  "uniforms": {
+                    "u_color": "#F2D2D9",
+                    "u_fibres": 0.08,
+                    "u_mottle": 0.09,
+                    "u_scale": 1
+                  }
+                }
+              ],
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "LEBjz",
+                  "x": 48,
+                  "y": 42,
+                  "name": "旅誌標題",
+                  "width": 520,
+                  "fill": "$blue",
+                  "fontFamily": "$chineseEditorial",
+                  "fontSize": 36,
+                  "fontWeight": "500",
+                  "lineHeight": 1.65,
+                  "content": "花藝旅誌",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "XVOPV",
+                  "x": 48,
+                  "y": 110,
+                  "name": "旅誌引言",
+                  "width": 520,
+                  "fill": "$ink",
+                  "fontFamily": "$chineseEditorial",
+                  "fontSize": 17,
+                  "fontWeight": "500",
+                  "lineHeight": 1.65,
+                  "content": "看見花，也看見生活的方式。",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "dWSWZ",
+                  "x": 48,
+                  "y": 180,
+                  "name": "日式花藝留白",
+                  "width": 500,
+                  "height": 352,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "v2.1/assets/ikebana.png",
+                    "mode": "cover"
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "DS0rB",
+                  "x": 48,
+                  "y": 558,
+                  "name": "影像說明",
+                  "width": 500,
+                  "fill": "$blue",
+                  "fontFamily": "$annotation",
+                  "fontSize": 15,
+                  "fontWeight": "400",
+                  "lineHeight": 1.5,
+                  "content": "一枝的線條，也能改變房間的表情。",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "miJhh",
+                  "x": 630,
+                  "y": 80,
+                  "name": "花藝觀察 0",
+                  "width": 330,
+                  "fill": "$blue",
+                  "fontFamily": "$chineseEditorial",
+                  "fontSize": 25,
+                  "fontWeight": "500",
+                  "lineHeight": 1.65,
+                  "content": "像街角花攤那樣豐盛",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "ialNx",
+                  "x": 630,
+                  "y": 175,
+                  "name": "花藝筆記 0",
+                  "width": 330,
+                  "fill": "$ink",
+                  "fontFamily": "$chineseEditorial",
+                  "fontSize": 16,
+                  "fontWeight": "500",
+                  "lineHeight": 1.65,
+                  "content": "從法式花束借來自然鬆開的輪廓，讓不同花朵，在同一束裡各自盛放。",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "sgN3m",
+                  "x": 1016,
+                  "y": 80,
+                  "name": "花藝觀察 1",
+                  "width": 330,
+                  "fill": "$blue",
+                  "fontFamily": "$chineseEditorial",
+                  "fontSize": 25,
+                  "fontWeight": "500",
+                  "lineHeight": 1.65,
+                  "content": "一枝，也是一種風景",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "KQKMH",
+                  "x": 1016,
+                  "y": 175,
+                  "name": "花藝筆記 1",
+                  "width": 330,
+                  "fill": "$ink",
+                  "fontFamily": "$chineseEditorial",
+                  "fontSize": 16,
+                  "fontWeight": "500",
+                  "lineHeight": 1.65,
+                  "content": "以日式花藝為靈感，看看枝條的方向，也把留白當成構圖的一部分。",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "Ot4Vp",
+                  "x": 630,
+                  "y": 350,
+                  "name": "花藝觀察 2",
+                  "width": 330,
+                  "fill": "$blue",
+                  "fontFamily": "$chineseEditorial",
+                  "fontSize": 25,
+                  "fontWeight": "500",
+                  "lineHeight": 1.65,
+                  "content": "把枝葉留給自然",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "v0Xuq",
+                  "x": 630,
+                  "y": 445,
+                  "name": "花藝筆記 2",
+                  "width": 330,
+                  "fill": "$ink",
+                  "fontFamily": "$chineseEditorial",
+                  "fontSize": 16,
+                  "fontWeight": "500",
+                  "lineHeight": 1.65,
+                  "content": "從北歐自然風格出發，讓綠葉、器皿與日光，一起成為日常的風景。",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "QIJjf",
+                  "x": 1016,
+                  "y": 350,
+                  "name": "花藝觀察 3",
+                  "width": 330,
+                  "fill": "$blue",
+                  "fontFamily": "$chineseEditorial",
+                  "fontSize": 25,
+                  "fontWeight": "500",
+                  "lineHeight": 1.65,
+                  "content": "讓顏色放在一起",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "YHS4C",
+                  "x": 1016,
+                  "y": 445,
+                  "name": "花藝筆記 3",
+                  "width": 330,
+                  "fill": "$ink",
+                  "fontFamily": "$chineseEditorial",
+                  "fontSize": 16,
+                  "fontWeight": "500",
+                  "lineHeight": 1.65,
+                  "content": "借用荷蘭花市的色彩靈感，把明黃、紫與粉紅並置，讓花的顏色說話。",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "id": "YbTkA",
+              "type": "ref",
+              "ref": "x1HcNw",
+              "name": "首頁桌面 Footer",
+              "x": 0,
+              "y": 4320
+            },
+            {
+              "type": "frame",
+              "id": "IhdMQ",
+              "x": 0,
+              "y": 1200,
+              "name": "V2.1 桌面選物段落",
+              "width": 1440,
+              "height": 2310,
+              "fill": "$paper",
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "u3tzH",
+                  "x": 48,
+                  "y": 25,
+                  "name": "商品區標題",
+                  "width": 1100,
+                  "fill": "$blue",
+                  "fontFamily": "$chineseEditorial",
+                  "fontSize": 42,
+                  "fontWeight": "500",
+                  "lineHeight": 1.65,
+                  "content": "挑一束，帶回你的日常。",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "tOEc3",
+                  "x": 48,
+                  "y": 102,
+                  "name": "商品區說明",
+                  "width": 1100,
+                  "fill": "$muted",
+                  "fontFamily": "$sans",
+                  "fontSize": 17,
+                  "fontWeight": "400",
+                  "lineHeight": 1.45,
+                  "content": "鮮花、植栽與乾燥花，把喜歡的風景留在身邊。",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "VFU8F",
+                  "x": 1220,
+                  "y": 120,
+                  "name": "商品數量",
+                  "width": 172,
+                  "fill": "$blue",
+                  "fontFamily": "$sans",
+                  "fontSize": 14,
+                  "fontWeight": "400",
+                  "lineHeight": 1.45,
+                  "content": "全部商品 8 件",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "id": "hyH9L",
+                  "x": 48,
+                  "y": 225,
+                  "name": "編輯選物導讀",
+                  "width": 432,
+                  "height": 610,
+                  "fill": "$pink",
+                  "layout": "none",
+                  "clip": true,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Z5skf",
+                      "x": 28,
+                      "y": 24,
+                      "name": "選物宣言",
+                      "width": 376,
+                      "fill": "$blue",
+                      "fontFamily": "$editorial",
+                      "fontSize": 75,
+                      "fontWeight": "500",
+                      "lineHeight": 1.45,
+                      "content": "Flowers,\ncloser.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "nRpxM",
+                      "x": 30,
+                      "y": 283,
+                      "name": "選物導讀",
+                      "width": 372,
+                      "fill": "$blue",
+                      "fontFamily": "$chineseEditorial",
+                      "fontSize": 29,
+                      "fontWeight": "500",
+                      "lineHeight": 1.65,
+                      "content": "花的風景，\n不必留在遠方。",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "MErPh",
+                      "x": 30,
+                      "y": 401,
+                      "name": "選物內文",
+                      "width": 372,
+                      "fill": "$ink",
+                      "fontFamily": "$chineseEditorial",
+                      "fontSize": 16,
+                      "fontWeight": "500",
+                      "lineHeight": 1.65,
+                      "content": "從一束花的顏色、一片葉的線條開始，\n把沿途喜歡的美好，帶回生活裡。",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "nP36n",
+                      "x": 30,
+                      "y": 542,
+                      "name": "導讀色彩樣本",
+                      "width": 70,
+                      "height": 14,
+                      "fill": "$blue"
+                    }
+                  ]
+                },
+                {
+                  "id": "mY8RY",
+                  "type": "ref",
+                  "ref": "UpCkX",
+                  "name": "選物 粉色玫瑰花束",
+                  "x": 504,
+                  "y": 225,
+                  "descendants": {
+                    "c6KGs": {
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1565279445322-30ab5314ff94?w=900",
+                        "mode": "cover"
+                      }
+                    },
+                    "ppmUQ": {
+                      "content": "粉色玫瑰花束"
+                    },
+                    "bMbWK": {
+                      "content": "20 朵粉色玫瑰，包起想說的心意。"
+                    },
+                    "w8TcC": {
+                      "content": "1,680"
+                    }
+                  }
+                },
+                {
+                  "id": "borQu",
+                  "type": "ref",
+                  "ref": "UpCkX",
+                  "name": "選物 白色百合花禮盒",
+                  "x": 960,
+                  "y": 225,
+                  "descendants": {
+                    "c6KGs": {
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "v2.1/assets/lily.png",
+                        "mode": "cover"
+                      }
+                    },
+                    "ppmUQ": {
+                      "content": "白色百合花禮盒"
+                    },
+                    "bMbWK": {
+                      "content": "6 枝白色百合，盛放一份祝福。"
+                    },
+                    "w8TcC": {
+                      "content": "1,280"
+                    }
+                  }
+                },
+                {
+                  "id": "u2vf6s",
+                  "type": "ref",
+                  "ref": "UpCkX",
+                  "name": "選物 繽紛向日葵花束",
+                  "x": 48,
+                  "y": 887,
+                  "descendants": {
+                    "c6KGs": {
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1543409777-30250849aa3e?w=900",
+                        "mode": "cover"
+                      }
+                    },
+                    "ppmUQ": {
+                      "content": "繽紛向日葵花束"
+                    },
+                    "bMbWK": {
+                      "content": "10 朵向日葵，把明亮送進日常。"
+                    },
+                    "w8TcC": {
+                      "content": "980"
+                    }
+                  }
+                },
+                {
+                  "id": "Jo3kJ",
+                  "type": "ref",
+                  "ref": "UpCkX",
+                  "name": "選物 紫色鬱金香盆栽",
+                  "x": 504,
+                  "y": 887,
+                  "descendants": {
+                    "c6KGs": {
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1668170782281-330e987237ba?w=900",
+                        "mode": "cover"
+                      }
+                    },
+                    "ppmUQ": {
+                      "content": "紫色鬱金香盆栽"
+                    },
+                    "bMbWK": {
+                      "content": "手工陶盆裡的一抹春日紫色。"
+                    },
+                    "w8TcC": {
+                      "content": "750"
+                    }
+                  }
+                },
+                {
+                  "id": "gfeV9",
+                  "type": "ref",
+                  "ref": "UpCkX",
+                  "name": "選物 乾燥花藝術花圈",
+                  "x": 960,
+                  "y": 887,
+                  "descendants": {
+                    "c6KGs": {
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "v2.1/assets/wreath.png",
+                        "mode": "cover"
+                      }
+                    },
+                    "ppmUQ": {
+                      "content": "乾燥花藝術花圈"
+                    },
+                    "bMbWK": {
+                      "content": "直徑約 30 cm，留下花材的另一種姿態。"
+                    },
+                    "w8TcC": {
+                      "content": "1,450"
+                    }
+                  }
+                },
+                {
+                  "id": "rf0OW",
+                  "type": "ref",
+                  "ref": "UpCkX",
+                  "name": "選物 迷你多肉組合盆",
+                  "x": 48,
+                  "y": 1549,
+                  "descendants": {
+                    "c6KGs": {
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1763609196518-46f0ee9d5cfd?w=900",
+                        "mode": "cover"
+                      }
+                    },
+                    "ppmUQ": {
+                      "content": "迷你多肉組合盆"
+                    },
+                    "bMbWK": {
+                      "content": "5 種迷你多肉，住進手工水泥盆。"
+                    },
+                    "w8TcC": {
+                      "content": "580"
+                    }
+                  }
+                },
+                {
+                  "id": "Q5vniI",
+                  "type": "ref",
+                  "ref": "UpCkX",
+                  "name": "選物 經典紅玫瑰花束",
+                  "x": 504,
+                  "y": 1549,
+                  "descendants": {
+                    "c6KGs": {
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1735598564837-dc45391d5ca1?w=900",
+                        "mode": "cover"
+                      }
+                    },
+                    "ppmUQ": {
+                      "content": "經典紅玫瑰花束"
+                    },
+                    "bMbWK": {
+                      "content": "99 朵紅玫瑰，獻給重要的時刻。"
+                    },
+                    "w8TcC": {
+                      "content": "3,980"
+                    }
+                  }
+                },
+                {
+                  "id": "TZYx6",
+                  "type": "ref",
+                  "ref": "UpCkX",
+                  "name": "選物 季節鮮花訂閱（月配）",
+                  "x": 960,
+                  "y": 1549,
+                  "descendants": {
+                    "c6KGs": {
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1610190427750-03e9095f18e3?w=900",
+                        "mode": "cover"
+                      }
+                    },
+                    "ppmUQ": {
+                      "content": "季節鮮花訂閱（月配）"
+                    },
+                    "bMbWK": {
+                      "content": "由花藝師搭配當季花材，每月一束。"
+                    },
+                    "w8TcC": {
+                      "content": "890"
+                    }
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "lijGr",
+                  "x": 48,
+                  "y": 2233,
+                  "name": "商品頁碼",
+                  "width": 1344,
+                  "fill": "$muted",
+                  "fontFamily": "$sans",
+                  "fontSize": 14,
+                  "fontWeight": "400",
+                  "lineHeight": 1.45,
+                  "textAlign": "center",
+                  "content": "第 1 頁，共 1 頁",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "NsO0M",
+          "x": 2140,
+          "y": 0,
+          "name": "V2.1 行動首頁",
+          "width": 390,
+          "height": 5142,
+          "fill": "$paper",
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "id": "NctO3",
+              "type": "ref",
+              "ref": "eIPZT",
+              "name": "首頁行動 Header",
+              "x": 0,
+              "y": 0
+            },
+            {
+              "type": "text",
+              "id": "MjrdG",
+              "x": 20,
+              "y": 1320,
+              "name": "商品區標題",
+              "width": 350,
+              "fill": "$blue",
+              "fontFamily": "$chineseEditorial",
+              "fontSize": 32,
+              "fontWeight": "500",
+              "lineHeight": 1.65,
+              "content": "挑一束，\n帶回你的日常。",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "f6Kgzn",
+              "x": 20,
+              "y": 1440,
+              "name": "商品區說明",
+              "width": 350,
+              "fill": "$muted",
+              "fontFamily": "$sans",
+              "fontSize": 16,
+              "fontWeight": "400",
+              "lineHeight": 1.45,
+              "content": "鮮花、植栽與乾燥花，\n把喜歡的風景留在身邊。",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "c57okL",
+              "x": 20,
+              "y": 1520,
+              "name": "商品數量",
+              "width": 350,
+              "fill": "$blue",
+              "fontFamily": "$sans",
+              "fontSize": 14,
+              "fontWeight": "400",
+              "lineHeight": 1.45,
+              "content": "全部商品 8 件",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "Ld7yJ",
+              "x": 20,
+              "y": 1580,
+              "name": "編輯選物導讀",
+              "width": 350,
+              "height": 220,
+              "fill": "$pink",
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "XNrSN",
+                  "x": 18,
+                  "y": 24,
+                  "name": "選物宣言",
+                  "width": 180,
+                  "fill": "$blue",
+                  "fontFamily": "$editorial",
+                  "fontSize": 44,
+                  "fontWeight": "500",
+                  "lineHeight": 1.1,
+                  "content": "Flowers,\ncloser.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "GN5VQ",
+                  "x": 210,
+                  "y": 35,
+                  "name": "選物導讀",
+                  "width": 122,
+                  "fill": "$blue",
+                  "fontFamily": "$chineseEditorial",
+                  "fontSize": 20,
+                  "fontWeight": "500",
+                  "lineHeight": 1.65,
+                  "content": "花的風景，\n不必留在\n遠方。",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "P8BTuR",
+                  "x": 18,
+                  "y": 172,
+                  "name": "選物內文",
+                  "width": 314,
+                  "fill": "$ink",
+                  "fontFamily": "$chineseEditorial",
+                  "fontSize": 13,
+                  "fontWeight": "500",
+                  "lineHeight": 1.65,
+                  "content": "把沿途喜歡的美好，帶回生活裡。",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "id": "szA7y",
+              "type": "ref",
+              "ref": "IwIFn",
+              "name": "選物 粉色玫瑰花束",
+              "x": 20,
+              "y": 1850,
+              "descendants": {
+                "IkuhV": {
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "https://images.unsplash.com/photo-1565279445322-30ab5314ff94?w=900",
+                    "mode": "cover"
+                  }
+                },
+                "IjgN1": {
+                  "content": "粉色玫瑰花束"
+                },
+                "puRmb": {
+                  "content": "NT$ 1,680"
+                }
+              }
+            },
+            {
+              "id": "Yuwfs",
+              "type": "ref",
+              "ref": "IwIFn",
+              "name": "選物 白色百合花禮盒",
+              "x": 202,
+              "y": 1850,
+              "descendants": {
+                "IkuhV": {
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "v2.1/assets/lily.png",
+                    "mode": "cover"
+                  }
+                },
+                "IjgN1": {
+                  "content": "白色百合花禮盒"
+                },
+                "puRmb": {
+                  "content": "NT$ 1,280"
+                }
+              }
+            },
+            {
+              "id": "INBkv",
+              "type": "ref",
+              "ref": "IwIFn",
+              "name": "選物 繽紛向日葵花束",
+              "x": 20,
+              "y": 2216,
+              "descendants": {
+                "IkuhV": {
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "https://images.unsplash.com/photo-1543409777-30250849aa3e?w=900",
+                    "mode": "cover"
+                  }
+                },
+                "IjgN1": {
+                  "content": "繽紛向日葵花束"
+                },
+                "puRmb": {
+                  "content": "NT$ 980"
+                }
+              }
+            },
+            {
+              "id": "SVSzP",
+              "type": "ref",
+              "ref": "IwIFn",
+              "name": "選物 紫色鬱金香盆栽",
+              "x": 202,
+              "y": 2216,
+              "descendants": {
+                "IkuhV": {
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "https://images.unsplash.com/photo-1668170782281-330e987237ba?w=900",
+                    "mode": "cover"
+                  }
+                },
+                "IjgN1": {
+                  "content": "紫色鬱金香盆栽"
+                },
+                "puRmb": {
+                  "content": "NT$ 750"
+                }
+              }
+            },
+            {
+              "id": "R2uGA",
+              "type": "ref",
+              "ref": "IwIFn",
+              "name": "選物 乾燥花藝術花圈",
+              "x": 20,
+              "y": 2582,
+              "descendants": {
+                "IkuhV": {
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "v2.1/assets/wreath.png",
+                    "mode": "cover"
+                  }
+                },
+                "IjgN1": {
+                  "content": "乾燥花藝術花圈"
+                },
+                "puRmb": {
+                  "content": "NT$ 1,450"
+                }
+              }
+            },
+            {
+              "id": "FPNn7",
+              "type": "ref",
+              "ref": "IwIFn",
+              "name": "選物 迷你多肉組合盆",
+              "x": 202,
+              "y": 2582,
+              "descendants": {
+                "IkuhV": {
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "https://images.unsplash.com/photo-1763609196518-46f0ee9d5cfd?w=900",
+                    "mode": "cover"
+                  }
+                },
+                "IjgN1": {
+                  "content": "迷你多肉組合盆"
+                },
+                "puRmb": {
+                  "content": "NT$ 580"
+                }
+              }
+            },
+            {
+              "id": "D6Kem",
+              "type": "ref",
+              "ref": "IwIFn",
+              "name": "選物 經典紅玫瑰花束",
+              "x": 20,
+              "y": 2948,
+              "descendants": {
+                "IkuhV": {
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "https://images.unsplash.com/photo-1735598564837-dc45391d5ca1?w=900",
+                    "mode": "cover"
+                  }
+                },
+                "IjgN1": {
+                  "content": "經典紅玫瑰花束"
+                },
+                "puRmb": {
+                  "content": "NT$ 3,980"
+                }
+              }
+            },
+            {
+              "id": "TdnMw",
+              "type": "ref",
+              "ref": "IwIFn",
+              "name": "選物 季節鮮花訂閱（月配）",
+              "x": 202,
+              "y": 2948,
+              "descendants": {
+                "IkuhV": {
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "https://images.unsplash.com/photo-1610190427750-03e9095f18e3?w=900",
+                    "mode": "cover"
+                  }
+                },
+                "IjgN1": {
+                  "content": "季節鮮花訂閱（月配）"
+                },
+                "puRmb": {
+                  "content": "NT$ 890"
+                }
+              }
+            },
+            {
+              "type": "text",
+              "id": "yxFM3",
+              "x": 20,
+              "y": 3354,
+              "name": "商品頁碼",
+              "width": 350,
+              "fill": "$muted",
+              "fontFamily": "$sans",
+              "fontSize": 14,
+              "fontWeight": "400",
+              "lineHeight": 1.45,
+              "textAlign": "center",
+              "content": "第 1 頁，共 1 頁",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "vChkl",
+              "x": 0,
+              "y": 3454,
+              "name": "V2.1 行動花藝旅誌",
+              "width": 390,
+              "height": 1158,
+              "fill": [
+                "$pink",
+                {
+                  "type": "shader",
+                  "opacity": 0.35,
+                  "enabled": true,
+                  "url": "v2.1/shaders/paper.glsl",
+                  "uniforms": {
+                    "u_color": "#F2D2D9",
+                    "u_fibres": 0.08,
+                    "u_mottle": 0.09,
+                    "u_scale": 1
+                  }
+                }
+              ],
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "ChWW3",
+                  "x": 20,
+                  "y": 34,
+                  "name": "旅誌標題",
+                  "width": 350,
+                  "fill": "$blue",
+                  "fontFamily": "$chineseEditorial",
+                  "fontSize": 30,
+                  "fontWeight": "500",
+                  "lineHeight": 1.65,
+                  "content": "花藝旅誌",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "LLCvH",
+                  "x": 20,
+                  "y": 94,
+                  "name": "旅誌引言",
+                  "width": 350,
+                  "fill": "$ink",
+                  "fontFamily": "$chineseEditorial",
+                  "fontSize": 16,
+                  "fontWeight": "500",
+                  "lineHeight": 1.65,
+                  "content": "看見花，也看見生活的方式。",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "m8igH",
+                  "x": 20,
+                  "y": 155,
+                  "name": "日式花藝留白",
+                  "width": 350,
+                  "height": 260,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "v2.1/assets/ikebana.png",
+                    "mode": "cover"
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "SHA2f",
+                  "x": 20,
+                  "y": 440,
+                  "name": "影像說明",
+                  "width": 350,
+                  "fill": "$blue",
+                  "fontFamily": "$annotation",
+                  "fontSize": 14,
+                  "fontWeight": "400",
+                  "lineHeight": 1.5,
+                  "content": "一枝的線條，也能改變房間的表情。",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "RLsPo",
+                  "x": 20,
+                  "y": 507,
+                  "name": "花藝觀察 0",
+                  "width": 350,
+                  "fill": "$blue",
+                  "fontFamily": "$chineseEditorial",
+                  "fontSize": 24,
+                  "fontWeight": "500",
+                  "lineHeight": 1.65,
+                  "content": "像街角花攤那樣豐盛",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "fwgCF",
+                  "x": 20,
+                  "y": 560,
+                  "name": "花藝筆記 0",
+                  "width": 350,
+                  "fill": "$ink",
+                  "fontFamily": "$chineseEditorial",
+                  "fontSize": 16,
+                  "fontWeight": "500",
+                  "lineHeight": 1.65,
+                  "content": "從法式花束借來自然鬆開的輪廓，讓不同花朵，在同一束裡各自盛放。",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "G3LHb1",
+                  "x": 20,
+                  "y": 667,
+                  "name": "花藝觀察 1",
+                  "width": 350,
+                  "fill": "$blue",
+                  "fontFamily": "$chineseEditorial",
+                  "fontSize": 24,
+                  "fontWeight": "500",
+                  "lineHeight": 1.65,
+                  "content": "一枝，也是一種風景",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "cmHVu",
+                  "x": 20,
+                  "y": 720,
+                  "name": "花藝筆記 1",
+                  "width": 350,
+                  "fill": "$ink",
+                  "fontFamily": "$chineseEditorial",
+                  "fontSize": 16,
+                  "fontWeight": "500",
+                  "lineHeight": 1.65,
+                  "content": "以日式花藝為靈感，看看枝條的方向，也把留白當成構圖的一部分。",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "RqBtV",
+                  "x": 20,
+                  "y": 827,
+                  "name": "花藝觀察 2",
+                  "width": 350,
+                  "fill": "$blue",
+                  "fontFamily": "$chineseEditorial",
+                  "fontSize": 24,
+                  "fontWeight": "500",
+                  "lineHeight": 1.65,
+                  "content": "把枝葉留給自然",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "N9Cp6",
+                  "x": 20,
+                  "y": 880,
+                  "name": "花藝筆記 2",
+                  "width": 350,
+                  "fill": "$ink",
+                  "fontFamily": "$chineseEditorial",
+                  "fontSize": 16,
+                  "fontWeight": "500",
+                  "lineHeight": 1.65,
+                  "content": "從北歐自然風格出發，讓綠葉、器皿與日光，一起成為日常的風景。",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "m9FhWq",
+                  "x": 20,
+                  "y": 987,
+                  "name": "花藝觀察 3",
+                  "width": 350,
+                  "fill": "$blue",
+                  "fontFamily": "$chineseEditorial",
+                  "fontSize": 24,
+                  "fontWeight": "500",
+                  "lineHeight": 1.65,
+                  "content": "讓顏色放在一起",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "odgXm",
+                  "x": 20,
+                  "y": 1040,
+                  "name": "花藝筆記 3",
+                  "width": 350,
+                  "fill": "$ink",
+                  "fontFamily": "$chineseEditorial",
+                  "fontSize": 16,
+                  "fontWeight": "500",
+                  "lineHeight": 1.65,
+                  "content": "借用荷蘭花市的色彩靈感，把明黃、紫與粉紅並置，讓花的顏色說話。",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "id": "jqk0Y",
+              "type": "ref",
+              "ref": "EI6zq",
+              "name": "首頁行動 Footer",
+              "x": 0,
+              "y": 4692
+            },
+            {
+              "type": "frame",
+              "id": "Xv0VD",
+              "x": 0,
+              "y": 140,
+              "name": "V2.1 行動開場",
+              "width": 390,
+              "height": 1130,
+              "fill": "$paper",
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "rxuPE",
+                  "x": 20,
+                  "y": 34,
+                  "name": "品牌主題",
+                  "width": 350,
+                  "fill": "$blue",
+                  "fontFamily": "$chineseEditorial",
+                  "fontSize": 16,
+                  "fontWeight": "500",
+                  "lineHeight": 1.65,
+                  "content": "花漾生活・世界花藝旅誌",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "XiMfL",
+                  "x": 15,
+                  "y": 80,
+                  "name": "主題刊頭",
+                  "width": 365,
+                  "effect": {
+                    "type": "shader",
+                    "url": "v2.1/shaders/grain.glsl",
+                    "enabled": false
+                  },
+                  "fill": [
+                    "$blue",
+                    {
+                      "type": "shader",
+                      "opacity": 0.24,
+                      "enabled": true,
+                      "url": "v2.1/shaders/paper.glsl",
+                      "uniforms": {
+                        "u_color": "#243E90",
+                        "u_fibres": 0.08,
+                        "u_mottle": 0.08,
+                        "u_scale": 0.8
+                      }
+                    }
+                  ],
+                  "fontFamily": "$editorial",
+                  "fontSize": 73,
+                  "fontWeight": "500",
+                  "lineHeight": 1.03,
+                  "content": "Botanical\nJourneys",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "WDW9G",
+                  "x": 20,
+                  "y": 275,
+                  "name": "花店旅誌主攝影",
+                  "width": 350,
+                  "height": 410,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "v2.1/assets/florist.png",
+                    "mode": "cover"
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "gug7e",
+                  "x": 20,
+                  "y": 610,
+                  "name": "封面導讀",
+                  "width": 350,
+                  "height": 260,
+                  "fill": "$blue",
+                  "layout": "none",
+                  "clip": true,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Y4b2P",
+                      "x": 24,
+                      "y": 22,
+                      "name": "中文主標",
+                      "width": 302,
+                      "fill": "$white",
+                      "fontFamily": "$chineseEditorial",
+                      "fontSize": 31,
+                      "fontWeight": "500",
+                      "lineHeight": 1.5,
+                      "content": "讓生活，\n多一點遠方的花。",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "o7ybY",
+                      "x": 24,
+                      "y": 127,
+                      "name": "封面內文",
+                      "width": 302,
+                      "fill": "$white",
+                      "fontFamily": "$sans",
+                      "fontSize": 15,
+                      "fontWeight": "400",
+                      "lineHeight": 1.45,
+                      "content": "從世界花藝的風景，\n找到日常裡的一束。",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "id": "HFQ9g",
+                      "type": "ref",
+                      "ref": "KO6Cb",
+                      "name": "挑選花禮按鈕",
+                      "x": 24,
+                      "y": 194,
+                      "width": 302,
+                      "height": 48,
+                      "descendants": {
+                        "HsBRF": {
+                          "content": "挑選花禮",
+                          "width": 282
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "o6WNM",
+                  "x": 20,
+                  "y": 964,
+                  "name": "明信片導讀",
+                  "width": 166,
+                  "fill": "$blue",
+                  "fontFamily": "$annotation",
+                  "fontSize": 22,
+                  "fontWeight": "400",
+                  "lineHeight": 1.5,
+                  "content": "讓遠方的風景，\n在家裡生根。",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "id": "TJmhR",
+                  "x": 198,
+                  "y": 910,
+                  "name": "V2.1 行動明信片",
+                  "rotation": -4,
+                  "width": 172,
+                  "height": 194,
+                  "fill": "#FFFFFF00",
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "path",
+                      "id": "N93KI9",
+                      "x": 0,
+                      "y": 0,
+                      "name": "局部撕紙紙張",
+                      "width": 172,
+                      "height": 194,
+                      "fill": [
+                        "$yellow",
+                        {
+                          "type": "shader",
+                          "opacity": 0.52,
+                          "enabled": true,
+                          "url": "v2.1/shaders/paper.glsl",
+                          "uniforms": {
+                            "u_color": "#F5DA75",
+                            "u_fibres": 0.14,
+                            "u_mottle": 0.12,
+                            "u_scale": 1
+                          }
+                        }
+                      ],
+                      "geometry": "M0 0l172 0 0 191-6 3-6-2-6 1-6-3-6 2-6 2-6-3-6 2-6-4-6 3-6 1-6 1-6-2-6 1-6-3-6 2-6 2-6-3-6 2-6-4-6 3-6 1-6 1-6-2-6 1-6-3-6 2-6 2-4-2z",
+                      "viewBox": [
+                        0,
+                        0,
+                        172,
+                        194
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "bch19",
+                      "x": 10,
+                      "y": 10,
+                      "name": "花藝留白攝影",
+                      "width": 152,
+                      "height": 116,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "v2.1/assets/ikebana.png",
+                        "mode": "cover"
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "id": "Ks0iw",
+                      "x": 10,
+                      "y": 139,
+                      "name": "明信片短句",
+                      "width": 152,
+                      "fill": "$blue",
+                      "fontFamily": "$annotation",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "lineHeight": 1.5,
+                      "content": "帶一點花的\n風景回家。",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "osx3W",
+                      "x": 0,
+                      "y": 0,
+                      "name": "V2.1 行動郵戳局部",
+                      "context": "按紙框邊界自然裁切；郵戳相對紙框獨立旋轉-31°；可見原稿面積小於50%。",
+                      "width": 172,
+                      "height": 194,
+                      "fill": "#FFFFFF00",
+                      "layout": "none",
+                      "clip": true,
+                      "children": [
+                        {
+                          "id": "QkvGg",
+                          "type": "ref",
+                          "ref": "s2eQLW",
+                          "name": "郵戳油墨片段",
+                          "x": 100,
+                          "y": -48,
+                          "opacity": 0.48,
+                          "enabled": true,
+                          "rotation": -31
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "NGfPh",
+          "x": 1570,
+          "y": -3400,
+          "name": "V2.1 局部質感與郵戳規範",
+          "width": 960,
+          "height": 1900,
+          "fill": "$paper",
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "TyirY",
+              "x": 48,
+              "y": 260,
+              "name": "V2.1 郵戳原稿",
+              "enabled": false,
+              "width": 116,
+              "height": 116,
+              "fill": "#FFFFFF00",
+              "reusable": true,
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "path",
+                  "id": "zUJdb",
+                  "x": 0,
+                  "y": 0,
+                  "name": "殘缺圓環 0",
+                  "width": 116,
+                  "height": 116,
+                  "stroke": "$blue",
+                  "strokeWidth": 1.1,
+                  "strokeLinecap": "round",
+                  "fill": "#FFFFFF00",
+                  "geometry": "M66.70687 12.59322a43 43 0 0 1 20.94175 64.45207",
+                  "viewBox": [
+                    0,
+                    0,
+                    116,
+                    116
+                  ]
+                },
+                {
+                  "type": "path",
+                  "id": "a1yKBB",
+                  "x": 0,
+                  "y": 0,
+                  "name": "殘缺圓環 1",
+                  "width": 116,
+                  "height": 116,
+                  "stroke": "$blue",
+                  "strokeWidth": 1.1,
+                  "strokeLinecap": "round",
+                  "fill": "#FFFFFF00",
+                  "geometry": "M85.41728 80.06078a43 43 0 0 1-68.64082-2.39699",
+                  "viewBox": [
+                    0,
+                    0,
+                    116,
+                    116
+                  ]
+                },
+                {
+                  "type": "path",
+                  "id": "houXf",
+                  "x": 0,
+                  "y": 0,
+                  "name": "殘缺圓環 2",
+                  "width": 116,
+                  "height": 116,
+                  "stroke": "$blue",
+                  "strokeWidth": 1.1,
+                  "strokeLinecap": "round",
+                  "fill": "#FFFFFF00",
+                  "geometry": "M14.39135 73.84681a43 43 0 0 1 9.39811-53.29932",
+                  "viewBox": [
+                    0,
+                    0,
+                    116,
+                    116
+                  ]
+                },
+                {
+                  "type": "path",
+                  "id": "EKIMk",
+                  "x": 0,
+                  "y": 0,
+                  "name": "殘缺圓環 3",
+                  "width": 116,
+                  "height": 116,
+                  "stroke": "$blue",
+                  "strokeWidth": 1.1,
+                  "strokeLinecap": "round",
+                  "fill": "#FFFFFF00",
+                  "geometry": "M29.21347 16.53393a43 43 0 0 1 31.72673-5.59428",
+                  "viewBox": [
+                    0,
+                    0,
+                    116,
+                    116
+                  ]
+                },
+                {
+                  "type": "path",
+                  "id": "txgZK",
+                  "x": 0,
+                  "y": 0,
+                  "name": "殘缺圓環 4",
+                  "width": 116,
+                  "height": 116,
+                  "stroke": "$blue",
+                  "strokeWidth": 1.1,
+                  "strokeLinecap": "round",
+                  "fill": "#FFFFFF00",
+                  "geometry": "M59.69273 16.80854a37 37 0 0 1 19.36736 61.4254",
+                  "viewBox": [
+                    0,
+                    0,
+                    116,
+                    116
+                  ]
+                },
+                {
+                  "type": "path",
+                  "id": "x3C75Y",
+                  "x": 0,
+                  "y": 0,
+                  "name": "殘缺圓環 5",
+                  "width": 116,
+                  "height": 116,
+                  "stroke": "$blue",
+                  "strokeWidth": 1.1,
+                  "strokeLinecap": "round",
+                  "fill": "#FFFFFF00",
+                  "geometry": "M74.77947 82.1564a37 37 0 0 1-58.68041-20.20529",
+                  "viewBox": [
+                    0,
+                    0,
+                    116,
+                    116
+                  ]
+                },
+                {
+                  "type": "path",
+                  "id": "j4JTU",
+                  "x": 0,
+                  "y": 0,
+                  "name": "殘缺圓環 6",
+                  "width": 116,
+                  "height": 116,
+                  "stroke": "$blue",
+                  "strokeWidth": 1.1,
+                  "strokeLinecap": "round",
+                  "fill": "#FFFFFF00",
+                  "geometry": "M15.20269 56.86755a37 37 0 0 1 34.86088-40.81684",
+                  "viewBox": [
+                    0,
+                    0,
+                    116,
+                    116
+                  ]
+                },
+                {
+                  "type": "path",
+                  "id": "oabXp",
+                  "x": 0,
+                  "y": 0,
+                  "name": "局部消印線 0",
+                  "width": 116,
+                  "height": 116,
+                  "stroke": "$blue",
+                  "strokeWidth": 0.9,
+                  "strokeLinecap": "round",
+                  "fill": "#FFFFFF00",
+                  "geometry": "M82 48c5-4 9 4 14 0s9-4 14 0l5 1",
+                  "viewBox": [
+                    0,
+                    0,
+                    116,
+                    116
+                  ]
+                },
+                {
+                  "type": "path",
+                  "id": "vPZOE",
+                  "x": 0,
+                  "y": 0,
+                  "name": "局部消印線 1",
+                  "width": 116,
+                  "height": 116,
+                  "stroke": "$blue",
+                  "strokeWidth": 0.9,
+                  "strokeLinecap": "round",
+                  "fill": "#FFFFFF00",
+                  "geometry": "M82 56c5-4 9 4 14 0s9-4 14 0l5 1",
+                  "viewBox": [
+                    0,
+                    0,
+                    116,
+                    116
+                  ]
+                },
+                {
+                  "type": "path",
+                  "id": "SA4B7",
+                  "x": 0,
+                  "y": 0,
+                  "name": "局部消印線 2",
+                  "width": 116,
+                  "height": 116,
+                  "stroke": "$blue",
+                  "strokeWidth": 0.9,
+                  "strokeLinecap": "round",
+                  "fill": "#FFFFFF00",
+                  "geometry": "M82 64c5-4 9 4 14 0s9-4 14 0l5 1",
+                  "viewBox": [
+                    0,
+                    0,
+                    116,
+                    116
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "IyIRa",
+                  "x": 18,
+                  "y": 33,
+                  "name": "品牌短字",
+                  "width": 69,
+                  "fill": "$blue",
+                  "fontFamily": "$editorial",
+                  "fontSize": 12,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.2,
+                  "textAlign": "center",
+                  "content": "Flower Life",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "T7Xki",
+                  "x": 25,
+                  "y": 61,
+                  "name": "主題短字",
+                  "width": 55,
+                  "fill": "$blue",
+                  "fontFamily": "$sans",
+                  "fontSize": 8,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.2,
+                  "textAlign": "center",
+                  "content": "Botanical",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "PSRzZ",
+                  "x": 29,
+                  "y": 76,
+                  "name": "旅行記憶",
+                  "width": 47,
+                  "fill": "$blue",
+                  "fontFamily": "$sans",
+                  "fontSize": 8,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.2,
+                  "textAlign": "center",
+                  "content": "Journeys",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "f302ni",
+              "x": 48,
+              "y": 40,
+              "name": "材質規範標題",
+              "width": 864,
+              "fill": "$blue",
+              "fontFamily": "$chineseEditorial",
+              "fontSize": 34,
+              "fontWeight": "400",
+              "lineHeight": 1.5,
+              "content": "紙張、油墨與旅行記憶",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "xKeDm",
+              "x": 48,
+              "y": 126,
+              "name": "材質規範說明",
+              "width": 864,
+              "fill": "$ink",
+              "fontFamily": "$sans",
+              "fontSize": 18,
+              "fontWeight": "400",
+              "lineHeight": 1.5,
+              "content": "花藝與商品仍是主角。紙張感只在明信片與編輯段落出現，\n油墨質感只處理大型刊頭，不影響正文、價格與購物按鈕。",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "kSwhZ",
+              "x": 48,
+              "y": 210,
+              "name": "郵戳原稿標籤",
+              "width": 240,
+              "fill": "$blue",
+              "fontFamily": "$chineseEditorial",
+              "fontSize": 18,
+              "fontWeight": "400",
+              "lineHeight": 1.5,
+              "content": "自然蓋印的位置與角度",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "n0noR",
+              "x": 300,
+              "y": 210,
+              "name": "局部露出標籤",
+              "width": 560,
+              "fill": "$blue",
+              "fontFamily": "$chineseEditorial",
+              "fontSize": 18,
+              "fontWeight": "400",
+              "lineHeight": 1.5,
+              "content": "正式畫面僅露出局部",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "DX7WS",
+              "x": 48,
+              "y": 580,
+              "name": "郵戳使用比例",
+              "width": 864,
+              "fill": "$ink",
+              "fontFamily": "$sans",
+              "fontSize": 20,
+              "fontWeight": "400",
+              "lineHeight": 1.5,
+              "content": "每個首頁有11幅攝影構圖，郵戳只用於明信片：1 / 11 = 9.1%。\n桌面：116 × 116 原稿，獨立旋轉 +27°，左側裁切約34.5%。\n手機：60 × 60 原稿，獨立旋轉 −31°，上方裁切約36.7%。\n露出比例按旋轉後原稿與紙框的交集面積計算，均低於50%。\n郵戳不與紙框平行，可跨照片與紙框交界，不遮花藝主體。",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "S2s1Pv",
+              "x": 48,
+              "y": 820,
+              "name": "撕紙材質示範",
+              "width": 400,
+              "height": 230,
+              "fill": "#FFFFFF00",
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "path",
+                  "id": "AN08V",
+                  "x": 0,
+                  "y": 0,
+                  "name": "局部撕紙紙張",
+                  "width": 400,
+                  "height": 230,
+                  "fill": [
+                    "$yellow",
+                    {
+                      "type": "shader",
+                      "opacity": 0.52,
+                      "enabled": true,
+                      "url": "v2.1/shaders/paper.glsl",
+                      "uniforms": {
+                        "u_color": "#F5DA75",
+                        "u_fibres": 0.14,
+                        "u_mottle": 0.12,
+                        "u_scale": 1
+                      }
+                    }
+                  ],
+                  "geometry": "M0 0l400 0 0 227-6 3-6-2-6 1-6-3-6 2-6 2-6-3-6 2-6-4-6 3-6 1-6 1-6-2-6 1-6-3-6 2-6 2-6-3-6 2-6-4-6 3-6 1-6 1-6-2-6 1-6-3-6 2-6 2-6-3-6 2-6-4-6 3-6 1-6 1-6-2-6 1-6-3-6 2-6 2-6-3-6 2-6-4-6 3-6 1-6 1-6-2-6 1-6-3-6 2-6 2-6-3-6 2-6-4-6 3-6 1-6 1-6-2-6 1-6-3-6 2-6 2-6-3-6 2-6-4-6 3-6 1-4-1z",
+                  "viewBox": [
+                    0,
+                    0,
+                    400,
+                    230
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "udala",
+                  "x": 26,
+                  "y": 86,
+                  "name": "紙張示範短句",
+                  "width": 348,
+                  "fill": "$blue",
+                  "fontFamily": "$annotation",
+                  "fontSize": 28,
+                  "fontWeight": "400",
+                  "lineHeight": 1.5,
+                  "content": "留一點花的記憶。",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "GW4oz",
+              "x": 500,
+              "y": 820,
+              "name": "油墨材質示範",
+              "width": 400,
+              "height": 230,
+              "fill": "$paper",
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "lrwGi",
+                  "x": 20,
+                  "y": 15,
+                  "name": "油墨示範文字",
+                  "width": 360,
+                  "effect": {
+                    "type": "shader",
+                    "url": "v2.1/shaders/grain.glsl",
+                    "enabled": false
+                  },
+                  "fill": [
+                    "$blue",
+                    {
+                      "type": "shader",
+                      "opacity": 0.24,
+                      "enabled": true,
+                      "url": "v2.1/shaders/paper.glsl",
+                      "uniforms": {
+                        "u_color": "#243E90",
+                        "u_fibres": 0.08,
+                        "u_mottle": 0.08,
+                        "u_scale": 0.8
+                      }
+                    }
+                  ],
+                  "fontFamily": "$editorial",
+                  "fontSize": 70,
+                  "fontWeight": "400",
+                  "lineHeight": 1.2,
+                  "content": "Flower\nLife",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "Tfrd9",
+              "x": 48,
+              "y": 1150,
+              "name": "材質使用邊界",
+              "width": 864,
+              "fill": "$blue",
+              "fontFamily": "$chineseEditorial",
+              "fontSize": 22,
+              "fontWeight": "400",
+              "lineHeight": 1.5,
+              "content": "不在商品卡增加撕紙、郵戳或材質濾鏡。\n不遮住商品名稱、價格、庫存與購物操作。\n郵戳露出比例以遮罩限制在原稿一半以下，\n不使用日期、國家或景點資料暗示真實旅行紀錄。",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "WYgFq",
+              "x": 48,
+              "y": 1390,
+              "name": "局部文字示範",
+              "width": 864,
+              "fill": "$blue",
+              "fontFamily": "$editorial",
+              "fontSize": 24,
+              "fontWeight": "400",
+              "lineHeight": 1.5,
+              "content": "Bodoni Moda / Noto Serif TC\nLXGW WenKai TC / Noto Sans TC",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "pMc1x",
+              "x": 48,
+              "y": 1515,
+              "name": "註記文字示範",
+              "width": 864,
+              "fill": "$blue",
+              "fontFamily": "$annotation",
+              "fontSize": 31,
+              "fontWeight": "400",
+              "lineHeight": 1.5,
+              "content": "花的風景，最後停在日常。",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "HZYA8",
+              "x": 48,
+              "y": 1640,
+              "name": "素材保存規則",
+              "width": 864,
+              "fill": "$ink",
+              "fontFamily": "$sans",
+              "fontSize": 18,
+              "fontWeight": "400",
+              "lineHeight": 1.5,
+              "content": "V2.1 的本地照片與材質保存在 v2.1/ 內。\n不引用 V2 的 .pen 或 v2/ 資料夾。\n其餘既有商品照片沿用遠端來源，截圖可離線檢視。",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "y1sxSk",
+              "x": 48,
+              "y": 280,
+              "name": "郵戳裁切示範",
+              "context": "局部裁切郵戳；原稿高度116，露出高度52；不得解除遮罩顯示完整郵戳。",
+              "enabled": false,
+              "width": 116,
+              "height": 52,
+              "fill": "#FFFFFF00",
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "id": "A16C4H",
+                  "type": "ref",
+                  "ref": "TyirY",
+                  "name": "郵戳油墨片段",
+                  "x": 0,
+                  "y": -64,
+                  "opacity": 0.48,
+                  "enabled": true
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "YKiTs",
+              "x": 300,
+              "y": 260,
+              "name": "明信片套用示範",
+              "width": 300,
+              "height": 260,
+              "fill": "$yellow",
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "YvaTg",
+                  "x": 16,
+                  "y": 16,
+                  "name": "示範花藝照片",
+                  "width": 268,
+                  "height": 164,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "v2.1/assets/ikebana.png",
+                    "mode": "cover"
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "pqFDg",
+                  "x": 16,
+                  "y": 194,
+                  "name": "示範手寫短句",
+                  "width": 268,
+                  "fill": "$blue",
+                  "fontFamily": "$annotation",
+                  "fontSize": 17,
+                  "fontWeight": "400",
+                  "lineHeight": 1.5,
+                  "content": "帶一點花的風景回家。",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "id": "E1Bwqz",
+                  "x": 0,
+                  "y": 0,
+                  "name": "示範郵戳局部",
+                  "context": "按紙框邊界自然裁切；郵戳相對紙框獨立旋轉27°；可見原稿面積小於50%。",
+                  "width": 300,
+                  "height": 260,
+                  "fill": "#FFFFFF00",
+                  "layout": "none",
+                  "clip": true,
+                  "children": [
+                    {
+                      "id": "Z0ybj",
+                      "type": "ref",
+                      "ref": "TyirY",
+                      "name": "郵戳油墨片段",
+                      "x": -94,
+                      "y": 85,
+                      "opacity": 0.48,
+                      "enabled": true,
+                      "rotation": 27
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "dfNoq",
+              "x": 48,
+              "y": 280,
+              "name": "郵戳原稿保存說明",
+              "width": 220,
+              "fill": "$ink",
+              "fontFamily": "$sans",
+              "fontSize": 16,
+              "fontWeight": "400",
+              "lineHeight": 1.5,
+              "content": "桌面：左側裁切\n獨立旋轉 +27°\n\n手機：上方偏中裁切\n獨立旋轉 −31°",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "s2eQLW",
+              "x": 185,
+              "y": 260,
+              "name": "V2.1 行動郵戳原稿",
+              "enabled": false,
+              "width": 60,
+              "height": 60,
+              "fill": "#FFFFFF00",
+              "reusable": true,
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "path",
+                  "id": "lITM5",
+                  "x": 0,
+                  "y": 0,
+                  "name": "殘缺圓環 0",
+                  "width": 60,
+                  "height": 60,
+                  "stroke": "$blue",
+                  "strokeWidth": 0.5689655172413794,
+                  "strokeLinecap": "round",
+                  "fill": "#FFFFFF00",
+                  "geometry": "M66.70687 12.59322a43 43 0 0 1 20.94175 64.45207",
+                  "viewBox": [
+                    0,
+                    0,
+                    116,
+                    116
+                  ]
+                },
+                {
+                  "type": "path",
+                  "id": "aTuDt",
+                  "x": 0,
+                  "y": 0,
+                  "name": "殘缺圓環 1",
+                  "width": 60,
+                  "height": 60,
+                  "stroke": "$blue",
+                  "strokeWidth": 0.5689655172413794,
+                  "strokeLinecap": "round",
+                  "fill": "#FFFFFF00",
+                  "geometry": "M85.41728 80.06078a43 43 0 0 1-68.64082-2.39699",
+                  "viewBox": [
+                    0,
+                    0,
+                    116,
+                    116
+                  ]
+                },
+                {
+                  "type": "path",
+                  "id": "f9a4Fc",
+                  "x": 0,
+                  "y": 0,
+                  "name": "殘缺圓環 2",
+                  "width": 60,
+                  "height": 60,
+                  "stroke": "$blue",
+                  "strokeWidth": 0.5689655172413794,
+                  "strokeLinecap": "round",
+                  "fill": "#FFFFFF00",
+                  "geometry": "M14.39135 73.84681a43 43 0 0 1 9.39811-53.29932",
+                  "viewBox": [
+                    0,
+                    0,
+                    116,
+                    116
+                  ]
+                },
+                {
+                  "type": "path",
+                  "id": "fq3U4",
+                  "x": 0,
+                  "y": 0,
+                  "name": "殘缺圓環 3",
+                  "width": 60,
+                  "height": 60,
+                  "stroke": "$blue",
+                  "strokeWidth": 0.5689655172413794,
+                  "strokeLinecap": "round",
+                  "fill": "#FFFFFF00",
+                  "geometry": "M29.21347 16.53393a43 43 0 0 1 31.72673-5.59428",
+                  "viewBox": [
+                    0,
+                    0,
+                    116,
+                    116
+                  ]
+                },
+                {
+                  "type": "path",
+                  "id": "LIiWf",
+                  "x": 0,
+                  "y": 0,
+                  "name": "殘缺圓環 4",
+                  "width": 60,
+                  "height": 60,
+                  "stroke": "$blue",
+                  "strokeWidth": 0.5689655172413794,
+                  "strokeLinecap": "round",
+                  "fill": "#FFFFFF00",
+                  "geometry": "M59.69273 16.80854a37 37 0 0 1 19.36736 61.4254",
+                  "viewBox": [
+                    0,
+                    0,
+                    116,
+                    116
+                  ]
+                },
+                {
+                  "type": "path",
+                  "id": "PttUG",
+                  "x": 0,
+                  "y": 0,
+                  "name": "殘缺圓環 5",
+                  "width": 60,
+                  "height": 60,
+                  "stroke": "$blue",
+                  "strokeWidth": 0.5689655172413794,
+                  "strokeLinecap": "round",
+                  "fill": "#FFFFFF00",
+                  "geometry": "M74.77947 82.1564a37 37 0 0 1-58.68041-20.20529",
+                  "viewBox": [
+                    0,
+                    0,
+                    116,
+                    116
+                  ]
+                },
+                {
+                  "type": "path",
+                  "id": "l9491",
+                  "x": 0,
+                  "y": 0,
+                  "name": "殘缺圓環 6",
+                  "width": 60,
+                  "height": 60,
+                  "stroke": "$blue",
+                  "strokeWidth": 0.5689655172413794,
+                  "strokeLinecap": "round",
+                  "fill": "#FFFFFF00",
+                  "geometry": "M15.20269 56.86755a37 37 0 0 1 34.86088-40.81684",
+                  "viewBox": [
+                    0,
+                    0,
+                    116,
+                    116
+                  ]
+                },
+                {
+                  "type": "path",
+                  "id": "uPu3A",
+                  "x": 0,
+                  "y": 0,
+                  "name": "局部消印線 0",
+                  "width": 60,
+                  "height": 60,
+                  "stroke": "$blue",
+                  "strokeWidth": 0.4655172413793104,
+                  "strokeLinecap": "round",
+                  "fill": "#FFFFFF00",
+                  "geometry": "M82 48c5-4 9 4 14 0s9-4 14 0l5 1",
+                  "viewBox": [
+                    0,
+                    0,
+                    116,
+                    116
+                  ]
+                },
+                {
+                  "type": "path",
+                  "id": "P72kt",
+                  "x": 0,
+                  "y": 0,
+                  "name": "局部消印線 1",
+                  "width": 60,
+                  "height": 60,
+                  "stroke": "$blue",
+                  "strokeWidth": 0.4655172413793104,
+                  "strokeLinecap": "round",
+                  "fill": "#FFFFFF00",
+                  "geometry": "M82 56c5-4 9 4 14 0s9-4 14 0l5 1",
+                  "viewBox": [
+                    0,
+                    0,
+                    116,
+                    116
+                  ]
+                },
+                {
+                  "type": "path",
+                  "id": "CFozS",
+                  "x": 0,
+                  "y": 0,
+                  "name": "局部消印線 2",
+                  "width": 60,
+                  "height": 60,
+                  "stroke": "$blue",
+                  "strokeWidth": 0.4655172413793104,
+                  "strokeLinecap": "round",
+                  "fill": "#FFFFFF00",
+                  "geometry": "M82 64c5-4 9 4 14 0s9-4 14 0l5 1",
+                  "viewBox": [
+                    0,
+                    0,
+                    116,
+                    116
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "qSxRU",
+                  "x": 9.310344827586208,
+                  "y": 17.06896551724138,
+                  "name": "品牌短字",
+                  "width": 35.689655172413794,
+                  "fill": "$blue",
+                  "fontFamily": "$editorial",
+                  "fontSize": 6.206896551724139,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.2,
+                  "textAlign": "center",
+                  "content": "Flower Life",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "z4NoB9",
+                  "x": 12.931034482758621,
+                  "y": 31.551724137931036,
+                  "name": "主題短字",
+                  "width": 28.448275862068968,
+                  "fill": "$blue",
+                  "fontFamily": "$sans",
+                  "fontSize": 4.137931034482759,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.2,
+                  "textAlign": "center",
+                  "content": "Botanical",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "N4U6X",
+                  "x": 15.000000000000002,
+                  "y": 39.310344827586206,
+                  "name": "旅行記憶",
+                  "width": 24.31034482758621,
+                  "fill": "$blue",
+                  "fontFamily": "$sans",
+                  "fontSize": 4.137931034482759,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.2,
+                  "textAlign": "center",
+                  "content": "Journeys",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "paper": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "blue": {
+      "type": "color",
+      "value": "#243E90"
+    },
+    "yellow": {
+      "type": "color",
+      "value": "#F5DA75"
+    },
+    "pink": {
+      "type": "color",
+      "value": "#F2D2D9"
+    },
+    "ink": {
+      "type": "color",
+      "value": "#202B44"
+    },
+    "muted": {
+      "type": "color",
+      "value": "#656C7A"
+    },
+    "line": {
+      "type": "color",
+      "value": "#C9CEDB"
+    },
+    "white": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "sans": {
+      "type": "string",
+      "value": "Noto Sans TC"
+    },
+    "editorial": {
+      "type": "string",
+      "value": "Bodoni Moda"
+    },
+    "error": {
+      "type": "color",
+      "value": "#A22D46"
+    },
+    "chineseEditorial": {
+      "type": "string",
+      "value": "Noto Serif TC"
+    },
+    "annotation": {
+      "type": "string",
+      "value": "LXGW WenKai TC"
+    }
+  },
+  "fileToken": "d4cc16c0-c4bc-45c9-a024-c2cbbb994346"
+}
